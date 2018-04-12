@@ -137,27 +137,46 @@ run in CMSSW with alignment:
 	#    )
 
 
-condb: look for tag told by TA people
+## Getting a db:
+
+###Option 1:
+condb: look for tag pointed to by Tracker Alignment people
+e.g. https://cms-conddb.cern.ch/cmsDbBrowser/list/Prod/tags/TrackerAlignment_v21_offline
+
 See: IOV for that tag and the IOV we are running over
-do conddb copy for db for that tag: 
+Opdo condDB copy for db for that tag: 
 
-conddb copy  TrackerAlignment_v21_offline TrackerAlignment_v21_17F --destdb TrackerAlignment_17F.db --from 304911 --to 304912
+	conddb copy  TrackerAlignment_v21_offline TrackerAlignment_v21_17F --destdb TrackerAlignment_17F.db --from 304911 --to 304912
 
-conddb copy  <inputtag> <nameyou want/not same as tag> --destdb <arb_name>.db --from 304911 --to 304912
+	conddb copy  <inputtag> <nameyou want/not same as tag> --destdb <arb_name>.db --from 304911 --to 304912
 
-To See tag: conddb --db TrackerAlignment_17F.db listTags
+To check tag(s) of copied db: 
 
+	conddb --db TrackerAlignment_17F.db listTags
 
-Use to check payload is same as on condb: conddb --db TrackerAlignment_17F.db listTags
 
 Input example:
 
-#             cms.PSet(record = cms.string("TrackerAlignmentRcd"),
-#                      tag =  cms.string("TrackerAlignment_v21_17F"),
-#                      connect = cms.string('sqlite:_file:TrackerAlignment_17F.db')
-#                      ),
+	#             cms.PSet(record = cms.string("TrackerAlignmentRcd"),
+	#                      tag =  cms.string("TrackerAlignment_v21_17F"),
+	#                      connect = cms.string('sqlite:_file:TrackerAlignment_17F.db')
+	#                      ),
+
+###Option 2:
+Point directly to tag in condDB (can't specify IOV?) Maybe only useful for MC. (Ryan's comment)
 
 
-./createJobs.py data_CSC-1100-100001_2017F_CMSSW925p2_SingMu_MuAlCalIsoMuv1_94X_dataRun2_ReReco_EOY17_v4_ 1 data_CSC-1100-110001_2017Bpart2IOV_CMSSW940pre3_SingMu_MuAlCalIsoMu_94XRereco17_01.db SingleMuon_ALCARECO_MuAlCalIsolatedMu_PromptReco_304911-305350.py --json Cert_304911-305350_13TeV_EOY2017ReReco_Collisions17_JSON.txt --inputInBlocks -s data_CSC-1100-100001_2017F_CMSSW925p2_SingMu_MuAlCalIsoMuv1_94X_dataRun2_ReReco_EOY17_v4.sh --validationLabel data_CSC-1100-100001_2017F_CMSSW925p2_SingMu_MuAlCalIsoMuv1_94X_dataRun2_ReReco_EOY17_v4 --b --user_mail youremail --minTrackPt 30 --maxTrackPt 200 --maxDxy 0.2 --minNCrossedChambers 1 --residualsModel pureGaussian --peakNSigma 1.6 --station123params 111111 --station4params 101111 --cscparams 110001 --useResiduals 1100 --mapplots --curvatureplots --segdiffplots --extraPlots --globalTag 94X_dataRun2_ReReco_EOY17_v4 --createAlignNtuple --noCleanUp --noDT --gprcdconnect sqlite_file:GPR_Mar2_2018_SW944_run304911-305350_dL4_iter1.db --gprcd IdealGeometry --is_Alca
+	#             cms.PSet(record = cms.string("TrackerAlignmentRcd"),
+	#                      tag =  cms.string("TrackerAlignment_v21_offline"), 
+	#                      connect = cms.string('frontier://FrontierProd/CMS_CONDITIONS')
+	#                      ),
+
+
+
+##run alignment:
+
+Example creatJobs line:
+
+	./createJobs.py data_CSC-1100-100001_2017F_CMSSW925p2_SingMu_MuAlCalIsoMuv1_94X_dataRun2_ReReco_EOY17_v4_ 1 data_CSC-1100-110001_2017Bpart2IOV_CMSSW940pre3_SingMu_MuAlCalIsoMu_94XRereco17_01.db SingleMuon_ALCARECO_MuAlCalIsolatedMu_PromptReco_304911-305350.py --json Cert_304911-305350_13TeV_EOY2017ReReco_Collisions17_JSON.txt --inputInBlocks -s data_CSC-1100-100001_2017F_CMSSW925p2_SingMu_MuAlCalIsoMuv1_94X_dataRun2_ReReco_EOY17_v4.sh --validationLabel data_CSC-1100-100001_2017F_CMSSW925p2_SingMu_MuAlCalIsoMuv1_94X_dataRun2_ReReco_EOY17_v4 --b --user_mail youremail --minTrackPt 30 --maxTrackPt 200 --maxDxy 0.2 --minNCrossedChambers 1 --residualsModel pureGaussian --peakNSigma 1.6 --station123params 111111 --station4params 101111 --cscparams 110001 --useResiduals 1100 --mapplots --curvatureplots --segdiffplots --extraPlots --globalTag 94X_dataRun2_ReReco_EOY17_v4 --createAlignNtuple --noCleanUp --noDT --gprcdconnect sqlite_file:GPR_Mar2_2018_SW944_run304911-305350_dL4_iter1.db --gprcd IdealGeometry --is_Alca
 
 
