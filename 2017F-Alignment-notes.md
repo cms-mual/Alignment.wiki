@@ -89,54 +89,52 @@ GPR:
 
 	/afs/cern.ch/cms/CAF/CMSALCA/ALCA_MUONALIGN/www/muonGeometri​es/2017-11_data_ALCARECO_AlignmentWithRun2017BF/data_CSC-1100-110001_2017Bpart2IOV​*
 
-Tracker RCD, APE, template, deformation not needed as GT has what we need!
 
 GT: 
 
 	94X_dataRun2_ReReco_EOY17_v4 
 
+**Tracker RCD, APE, template, deformation not needed as GT has what we need!**
 
 
+To change tracker alignment if needed:
+run in CMSSW with alignment: 
 
+	cat gather_cfg.py | grep \#
 
-
-	To change tracker alignment if needed:
-
-	run in CMSSW with alignemnet: cat gather_cfg.py | grep \#
-
-# for json support
-try: # FUTURE: Python 2.6, prior to 2.6 requires simplejson
-# optionally: create ntuples along with tmp files
-# optionally: create a ntuple with MapPlot plugin
-# optionally do selective DT or CSC alignment
-# optionally use JSON file for good limi mask
-#json_file = 'Cert_136035-144114_7TeV_StreamExpress_Collisions10_JSON.txt'
-        #print "Run: ",run,"- This lumi starts at ", lsrange[0], " previous ended at ", prevblock[1]+1, " so I should merge"
-#add TrackDetectorAssociator lookup maps to the EventSetup
-# TODO : uncomment the line below when AlignmentProducer is updated:
-#process.looper.muonCollectionTag = cms.InputTag(muonCollectionTag)
-#process.looper.algoConfig.createNtuple = createAlignNtuple
-##T0 Correction on DT need GlobalMuons to be reconstructed
-if len(muonCollectionTag) > 0: # use Tracker Muons
-#else: #beginning 2016-rereco  (ALL in 80X_dataRun2_2016LegacyRepro_Candidate_v0)
-#    process.GlobalTag.toGet = cms.VPSet(
-#             cms.PSet(record = cms.string("TrackerAlignmentRcd"),
-#                      tag =  cms.string("TrackerAlignment_EOY16_sm1959"),
-#                      connect = cms.string('frontier://FrontierProd/CMS_CONDITIONS')
-#                      ),
-###             cms.PSet(record = cms.string("TrackerAlignmentErrorExtendedRcd"),
-###                      tag =  cms.string("TrackerAlignmentExtendedErrors_MP_Run2016B"),
-###                      connect = cms.string('frontier://FrontierProd/CMS_CONDITIONS')
-###                      ),
-#             cms.PSet(record = cms.string("SiPixelTemplateDBObjectRcd"),
-#                      tag =  cms.string("SiPixelTemplateDBObject_38T_v10_offline"),
-#                      connect = cms.string('frontier://FrontierProd/CMS_CONDITIONS')
-#                      ),
-#             cms.PSet(record = cms.string("TrackerSurfaceDeformationRcd"),
-#                      tag =  cms.string("TrackerSurfaceDeformations_EOY16_mp2269"),
-#                      connect = cms.string('frontier://FrontierProd/CMS_CONDITIONS')
-#                      )
-#    )
+	# for json support
+	try: # FUTURE: Python 2.6, prior to 2.6 requires simplejson
+	# optionally: create ntuples along with tmp files
+	# optionally: create a ntuple with MapPlot plugin
+	# optionally do selective DT or CSC alignment
+	# optionally use JSON file for good limi mask
+	#json_file = 'Cert_136035-144114_7TeV_StreamExpress_Collisions10_JSON.txt'
+	        #print "Run: ",run,"- This lumi starts at ", lsrange[0], " previous ended at ", prevblock[1]+1, " so I should merge"
+	#add TrackDetectorAssociator lookup maps to the EventSetup
+	# TODO : uncomment the line below when AlignmentProducer is updated:
+	#process.looper.muonCollectionTag = cms.InputTag(muonCollectionTag)
+	#process.looper.algoConfig.createNtuple = createAlignNtuple
+	##T0 Correction on DT need GlobalMuons to be reconstructed
+	if len(muonCollectionTag) > 0: # use Tracker Muons
+	#else: #beginning 2016-rereco  (ALL in 80X_dataRun2_2016LegacyRepro_Candidate_v0)
+	#    process.GlobalTag.toGet = cms.VPSet(
+	#             cms.PSet(record = cms.string("TrackerAlignmentRcd"),
+	#                      tag =  cms.string("TrackerAlignment_EOY16_sm1959"),
+	#                      connect = cms.string('frontier://FrontierProd/CMS_CONDITIONS')
+	#                      ),
+	###             cms.PSet(record = cms.string("TrackerAlignmentErrorExtendedRcd"),
+	###                      tag =  cms.string("TrackerAlignmentExtendedErrors_MP_Run2016B"),
+	###                      connect = cms.string('frontier://FrontierProd/CMS_CONDITIONS')
+	###                      ),
+	#             cms.PSet(record = cms.string("SiPixelTemplateDBObjectRcd"),
+	#                      tag =  cms.string("SiPixelTemplateDBObject_38T_v10_offline"),
+	#                      connect = cms.string('frontier://FrontierProd/CMS_CONDITIONS')
+	#                      ),
+	#             cms.PSet(record = cms.string("TrackerSurfaceDeformationRcd"),
+	#                      tag =  cms.string("TrackerSurfaceDeformations_EOY16_mp2269"),
+	#                      connect = cms.string('frontier://FrontierProd/CMS_CONDITIONS')
+	#                      )
+	#    )
 
 
 condb: look for tag told by TA people
