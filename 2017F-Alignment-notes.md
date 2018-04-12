@@ -14,14 +14,15 @@ For 2017F, we’ll use 94X_dataRun2_ReReco_EOY17_v4 (1)
 Then take the run numbers corresponding to the IOV we want. For 2017F, we want 304911 to 305898 (check plot in slides) **ask Luca**
 
 Then find an existing JSON file which is a superset of these IOV:
-Rereco JSON: https://cms-service-dqm.web.cern.ch/cms-service-dqm/CAF/certification/Collisions17/13TeV/ReReco/
+Rereco JSON: 
+	https://cms-service-dqm.web.cern.ch/cms-service-dqm/CAF/certification/Collisions17/13TeV/ReReco/
 Cert_294927-306462_13TeV_EOY2017ReReco_Collisions17_JSON.txt will work
 wget this file into lxplus environment
 
 Trim the JSON file to just have the IOV’s we want; 304911-305898
 Use brilcalc to check the integrated luminosity:
 You may need to install brilcalc first:
-brilcalc lumi -b "STABLE BEAMS" -i Cert_294927-306462_13TeV_EOY2017ReReco_Collisions17_JSON.txt --normtag /afs/cern.ch/user/l/lumipro/public/normtag_file/normtag_DATACERT.json -u /fb
+	brilcalc lumi -b "STABLE BEAMS" -i Cert_294927-306462_13TeV_EOY2017ReReco_Collisions17_JSON.txt --normtag /afs/cern.ch/user/l/lumipro/public/normtag_file/normtag_DATACERT.json -u /fb
 Doing brilcalc reveals that this JSON as it stands contains 9 fb-1, which is too much, so trim the JSON even more by trial-and-error (down to around 4 to 5 fb-1)
 
 Rename the JSON file appropriately with the runs we actually picked, e.g. Cert_304911-305350_13TeV_EOY2017ReReco_Collisions17_JSON.txt (2)
@@ -31,11 +32,11 @@ Appreciate Sasha.
 
 
 
-##Second, Creating an Input List for Data (python file):
+## Second, Creating an Input List for Data (python file):
 Create_InputListy.py requires a JSON file, a .list file (full of paths to ROOT files on DAS), and an Outname
 First we need to make a .list file. 
 
-eos find /store/data/Run2017F/SingleMuon/ALCARECO/MuAlCalIsolatedMu-PromptReco-v1/ | grep root > input_files.list
+	eos find /store/data/Run2017F/SingleMuon/ALCARECO/MuAlCalIsolatedMu-PromptReco-v1/ | grep root > input_files.list
 
 Rename the input_files.list appropriately for bookkeeping:
 SingleMuon_ALCARECO_MuAlCalIsolatedMu_PromptReco_304911-305350_2017F.list  → then put this name into Create_InputList.py, sans “.list” at the end
@@ -43,27 +44,29 @@ Put the name of our trimmed JSON in Create_InputList.py
 Make an appropriate outname like SingleMuon_ALCARECO_MuAlCalIsolatedMu_PromptReco_304911-305350.py
 
 
+## summary of previous steps:
+
+## Wednesday: submit GPR request, found GT, made JSON file, make the filelist.
+JSON + filelist = ~6 fb^-1 in 2017F
+File list: /afs/cern.ch/work/a/adthomps/public/SingleMuon_ALCARECO_MuAlCalIsolatedMu_PromptReco_304911-305350.py
+JSON: /afs/cern.ch/work/a/adthomps/public/Cert_304911-305350_13TeV_EOY2017ReReco_Collisions17_JSON.txt
 
 
-Wednesday: submit GPR request, found GT, made JSON file, make the filelist.
-	JSON + filelist = ~6 fb^-1 in 2017F
-	File list: /afs/cern.ch/work/a/adthomps/public/SingleMuon_ALCARECO_MuAlCalIsolatedMu_PromptReco_304911-305350.py
-	JSON: /afs/cern.ch/work/a/adthomps/public/Cert_304911-305350_13TeV_EOY2017ReReco_Collisions17_JSON.txt
+## Today:
+Using 9_4_4 and 9_4_0 alignment code
+File list: 
+	/afs/cern.ch/work/a/adthomps/public/SingleMuon_ALCARECO_MuAlCalIsolatedMu_PromptReco_304911-305350.py
 
+JSON:
+	/afs/cern.ch/work/a/adthomps/public/Cert_304911-305350_13TeV_EOY2017ReReco_Collisions17_JSON.txt
 
-Today:
-	Using 9_4_4 and 9_4_0 alignment code
+GPR: 
+	/afs/cern.ch/user/s/spiridon/public/gpr2018/GPR_Mar2_2018_SW944_run304911-305350_dL4_iter1.db
 
-	File list: /afs/cern.ch/work/a/adthomps/public/SingleMuon_ALCARECO_MuAlCalIsolatedMu_PromptReco_304911-305350.py
-
-	JSON:/afs/cern.ch/work/a/adthomps/public/Cert_304911-305350_13TeV_EOY2017ReReco_Collisions17_JSON.txt
-
-	GPR: /afs/cern.ch/user/s/spiridon/public/gpr2018/GPR_Mar2_2018_SW944_run304911-305350_dL4_iter1.db
-
-​	Previous Alignment (DT):
+​Previous Alignment (DT):
 	/afs/cern.ch/cms/CAF/CMSALCA/ALCA_MUONALIGN/www/muonGeometries/2017-11_data_ALCARECO_AlignmentWithRun2017BF/data_DT-1100-111111_2017part2*
 
-​	Previous Alignment (CSC):
+​Previous Alignment (CSC):
 	/afs/cern.ch/cms/CAF/CMSALCA/ALCA_MUONALIGN/www/muonGeometri​es/2017-11_data_ALCARECO_AlignmentWithRun2017BF/data_CSC-1100-110001_2017Bpart2IOV​*
 
 	Tracker RCD, APE, template, deformation not needed as GT has what we need!
