@@ -3,7 +3,7 @@
 | cmsenv      | Initialize CMSSW environment | |
 | voms-proxy-init -voms cms     | Get GRID cert     | |
 | git cms-addpkg | Download a local fork of a CMSSW file or folder |  |
-| cmsglimpse | Rudimentary code search | cmsglimpse “performT0Corr” | grep ".py" |
+| cmsglimpse | Rudimentary code search | cmsglimpse “performT0Corr” \| grep ".py" |
 | scram b -j8 | Compile code in CMS environment | |
 | bjobs | List running / pending jobs and their status | |
 | bkill -u username 0 | Kill all CAF jobs | |
