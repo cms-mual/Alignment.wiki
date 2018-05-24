@@ -7,7 +7,7 @@ DB location:
 /afs/cern.ch/cms/CAF/CMSALCA/ALCA_MUONALIGN/www/muonGeometries/
 
 
-###Validation Browser Directory:###
+Validation Browser Directory:
 /afs/cern.ch/cms/CAF/CMSALCA/ALCA_MUONALIGN/www/browser_plots/validation
 
 Validation Browser URL:
