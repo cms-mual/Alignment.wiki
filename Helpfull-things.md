@@ -5,3 +5,11 @@ json file location:
 DB location:
 
 /afs/cern.ch/cms/CAF/CMSALCA/ALCA_MUONALIGN/www/muonGeometries/
+
+
+###Validation Browser Directory:
+/afs/cern.ch/cms/CAF/CMSALCA/ALCA_MUONALIGN/www/browser_plots/validation
+
+###Validation Browser URL:
+http://cms-mual.web.cern.ch/cms-mual/browser/#
+
