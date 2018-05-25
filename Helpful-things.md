@@ -13,3 +13,14 @@ Validation Browser Directory:
 Validation Browser URL:
 http://cms-mual.web.cern.ch/cms-mual/browser/#
 
+
+brilcalc:
+
+ brilcalc lumi -i  Cert_314472-316271_13TeV_PromptReco_Collisions18_JSON_v2.txt -u /fb
+
+Install brilcalc on lxplus:
+
+export PATH=$HOME/.local/bin:/afs/cern.ch/cms/lumi/brilconda-X.Y.Z/bin:$PATH
+pip uninstall -y brilws
+pip install --install-option="--prefix=$HOME/.local" brilws
+pip show brilws
