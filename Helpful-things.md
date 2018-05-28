@@ -29,11 +29,12 @@ dasgoclient:
 be sure to voms-proxy-init -voms cms !!!
 
 Calculate file percentage at T2_CH_CERN:
-'''bash
+
+```bash
 #number 1:
  dasgoclient -query="file site=T2_CH_CERN dataset=/SingleMuon/Run2018A-MuAlCalIsolatedMu-PromptReco-v1/ALCARECO" | wc  
 
 #number 2:
 2. dasgoclient -query="file dataset=/SingleMuon/Run2018A-MuAlCalIsolatedMu-PromptReco-v1/ALCARECO" | wc 
-'''
+```
 divide 1 by 2
