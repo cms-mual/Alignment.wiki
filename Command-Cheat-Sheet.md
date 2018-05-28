@@ -4,9 +4,9 @@
 | voms-proxy-init -voms cms     | Get GRID cert     | |
 | git cms-addpkg | Download a local fork of a CMSSW file or folder |  |
 | cmsglimpse | CMSSW code search | cmsglimpse “performT0Corr” \| grep ".py" |
-| scram b -j8 | Compile code in CMS environment | |
+| scram b -j<#cores> | Compile code in CMS environment | scram b -j8 (8 cores)|
 | bjobs | List running / pending jobs and their status | |
-| bkill -u username 0 | Kill all CAF jobs | |
+| bkill -u <username> 0 | Kill all CAF jobs | |
 | edmDumpEventContent | Show the structure of an EDM format ROOT file | |
 | conddb --db <sqlitefile> --listTags | List the names of tags and records in an sqlite file | |
 | conddb --db <sqlitefile> --list <TagName> | List specific tag information | |
