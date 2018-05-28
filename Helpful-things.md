@@ -22,3 +22,16 @@ pip uninstall -y brilws
 pip install --install-option="--prefix=$HOME/.local" brilws
 pip show brilws
 ```
+
+
+dasgoclient:
+
+be sure to voms-proxy-init -voms cms !!!
+
+Calculate file percentage at T2_CH_CERN:
+
+1. dasgoclient -query="file site=T2_CH_CERN dataset=/SingleMuon/Run2018A-MuAlCalIsolatedMu-PromptReco-v1/ALCARECO" | wc  
+
+2. dasgoclient -query="file dataset=/SingleMuon/Run2018A-MuAlCalIsolatedMu-PromptReco-v1/ALCARECO" | wc 
+
+divide 1 by 2
