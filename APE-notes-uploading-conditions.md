@@ -191,6 +191,23 @@ Then you used upload follow insctrucitons:
 
 https://twiki.cern.ch/twiki/bin/view/CMS/ConditionUploader
 
+
+Example xml upload for test:
+
+'''xml
+{
+   "destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS",
+   "destinationTags": {
+       "DTAlignmentErrorExtended_6x6_2018A_FORTEST": {}
+   },
+   "inputTag": "DTAlignmentErrorExtendedRcd",
+   "since": null,
+   "userText": "FORTEST: APEs computed for DTs, 2018A 1st alignment: ~2.0 ^-fb"
+}
+'''
+
+Change since to latest IOV when appending?
+
 Something in compute_APE is display_ape which will visualize the results makeing sure everything is correct!
 
 /afs/cern.ch/work/l/lpernie/MuonAlign/WD/CMSSW_9_4_0_pre3/src/Alignment/MuonAlignmentAlgorithms/scripts/COMPUTE_APE/DISPLAY_APE.py
@@ -210,7 +227,6 @@ Hacking_xml writes a fake geometry.
 
 
 (this is only for startup)
-
 
 
 
