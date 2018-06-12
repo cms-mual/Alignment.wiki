@@ -91,3 +91,23 @@ There are instructions here as well: https://twiki.cern.ch/twiki/bin/view/CMS/Co
 
 
 
+4. check dqm:
+
+
+these are the validation plots:
+efficiency eta: https://cmsweb.cern.ch/dqm/relval/session/PHkw7q
+
+https://cmsweb.cern.ch/dqm/relval/session/VT1UrV#
+
+chi2: https://goo.gl/bT9qj9
+
+pulls: https://goo.gl/PgmfCY
+
+resolution: https://goo.gl/FX7hrg
+
+check online instead
+
+also, post directly to hn
+
+https://hypernews.cern.ch/HyperNews/CMS/get/calibrations.html
+
