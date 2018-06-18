@@ -13,9 +13,9 @@
 | crab submit -c <crab_config.py> | Submit CRAB job | |
 | crab status -d <crab_project_folder> | Check the status of a CRAB job | |
 | brilcalc lumi -b "STABLE BEAMS" -i <JSON_file> -u /fb | Check luminosity information | |
+|export PATH=$HOME/.local/bin:/afs/cern.ch/cms/lumi/brilconda-X.Y.Z/bin:$PATH| source brilcalc| |
 | eos quota \| grep "alca_muonalign" -A 5 | Check eos quota for alca muonalignment space | |
 |conddb copy  inputtag.db [nameyou want/not same as tag] --destdb <arb_name>.db --from 304911 --to 304912 | copy db from conddb | conddb copy tag CSCAlignmentErrorExtended_2017B --destdb CSCAlignmentErrorExtended_2017B_validation_21July2017.db |
-
 
 
 
