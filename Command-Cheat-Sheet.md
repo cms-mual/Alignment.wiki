@@ -8,7 +8,7 @@
 | bjobs | List running / pending jobs and their status | |
 | bkill -u <username> 0 | Kill all CAF jobs | |
 | edmDumpEventContent | Show the structure of an EDM format ROOT file | |
-| conddb --db <sqlitefile> --listTags | List the names of tags and records in an sqlite file | |
+| conddb --db <sqlitefile> --listTags | List the names of tags and records in an sqlite file | conddb --db inertGlobalPositionRcd.StdTags.1000p3.db listTags |
 | conddb --db <sqlitefile> --list <TagName> | List specific tag information | |
 | crab submit -c <crab_config.py> | Submit CRAB job | |
 | crab status -d <crab_project_folder> | Check the status of a CRAB job | |
