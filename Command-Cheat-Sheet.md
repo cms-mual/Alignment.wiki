@@ -2,6 +2,7 @@
 | ------------- |:-------------:| ------------- |
 | cmsenv      | Initialize CMSSW environment | |
 | voms-proxy-init -voms cms     | Get GRID cert     | |
+| source /cvmfs/cms.cern.ch/crab3/crab.sh | Source CRAB binaries | |
 | git cms-addpkg | Download a local fork of a CMSSW file or folder |  |
 | cmsglimpse | CMSSW code search | cmsglimpse “performT0Corr” \| grep ".py" |
 | scram b -j<#cores> | Compile code in CMS environment | scram b -j8 (8 cores)|
