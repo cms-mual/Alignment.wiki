@@ -1,6 +1,6 @@
 ## Publications and Detector Notes
-[_Alignment of the CMS Muon System with Cosmic-Ray and Beam-Halo Muons_, 2010](https://arxiv.org/pdf/0911.4022.pdf)
-[_Aligning the CMS Muon Chambers with the Muon Alignment System during an Extended Cosmic Ray Run_, 2010](https://arxiv.org/pdf/0911.4770.pdf)
+*[_Alignment of the CMS Muon System with Cosmic-Ray and Beam-Halo Muons_, 2010](https://arxiv.org/pdf/0911.4022.pdf)
+*[_Aligning the CMS Muon Chambers with the Muon Alignment System during an Extended Cosmic Ray Run_, 2010](https://arxiv.org/pdf/0911.4770.pdf)
 
 
 ## Talks by MuAl
