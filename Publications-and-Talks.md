@@ -7,7 +7,7 @@
 ### APS Talks
 * [_Track-Based Alignment of the CMS Muon System_](https://meetings.aps.org/Meeting/APR18/Session/S08.9) - A. Thompson, April 2018
 * [_Alignment of the Muon System at the CMS Experiment_](https://meetings.aps.org/Meeting/APR17/Session/R9.1) - R. Mueller, April 2017
-* [Improvement of the CMS Muon Reconstruction Performance due to Precise Track-based Alignment_](https://meetings.aps.org/Meeting/APR17/Session/R9.3) - M. Brown, April 2017
+* [_Improvement of the CMS Muon Reconstruction Performance due to Precise Track-based Alignment_](https://meetings.aps.org/Meeting/APR17/Session/R9.3) - M. Brown, April 2017
 
 ### Weekly Talks
 * 11 June, 2018 - [Physics Validation of new Geometry](https://indico.cern.ch/event/735938/contributions/3035490/attachments/1665193/2670072/ALCADB_physicsValidation.pdf) - R. Mueller @ Alca/DB
