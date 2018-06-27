@@ -1,3 +1,8 @@
+## Publications and Detector Notes
+[_Alignment of the CMS Muon System with Cosmic-Ray and Beam-Halo Muons_, 2010](https://arxiv.org/pdf/0911.4022.pdf)
+[_Aligning the CMS Muon Chambers with the Muon Alignment System during an Extended Cosmic Ray Run_, 2010](https://arxiv.org/pdf/0911.4770.pdf)
+
+
 ## Talks by MuAl
 
 * 11 June, 2018 - [Physics Validation of new Geometry](https://indico.cern.ch/event/735938/contributions/3035490/attachments/1665193/2670072/ALCADB_physicsValidation.pdf) - Ryan Mueller @ Alca/DB
