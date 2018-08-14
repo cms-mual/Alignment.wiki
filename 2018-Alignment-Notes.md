@@ -10,7 +10,7 @@
   * Cert_316505-317089_13TeV_PromptReco_Collisions18_JSON_MuonPhys.txt (Run Interval 2) (4.925/fb)
   * Cert_318828-319993_13TeV_PromptReco_Collisions18_JSON_MuonPhys.txt (Run Interval 3) (5.651/fb)
 * Filelist: *incoming*
-* Global Tag: 102X_dataRun2_v3
+* Global Tag: 102X_dataRun2_Prompt_v2
 * GPR: /afs/cern.ch/user/s/spiridon/public/gpr2018/GPR_May31_2018
 _SW1010_GT101Tkw22_run2018A_dL4_iter1.db
 
