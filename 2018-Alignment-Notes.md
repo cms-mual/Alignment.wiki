@@ -5,11 +5,11 @@
 
 * Reference Geometry (DT): /afs/cern.ch/cms/CAF/CMSALCA/ALCA_MUONALIGN/www/muonGeometries/2018-06_data_ALCARECO_AlignmentWithRun2018A/data_DT-1100-111111_2018APartial_CMSSW101-JSON_314472-316723_MP_101X_dataRun2_Prompt_TrackAlignAPE_w22_2018_May32_GPR_01.db
 * Reference Geometry (CSC): /afs/cern.ch/cms/CAF/CMSALCA/ALCA_MUONALIGN/www/muonGeometries/2018-06_data_ALCARECO_AlignmentWithRun2018A/data_CSC-1100-110001_2018A-314472-316271_CMSSW101_SingMu_MuAlCalIsoMuv1_101dataRun2PromptTrackAlignAPE_w22_2018_3iter_03.db
-* JSON file (in:'''/afs/cern.ch/work/a/adthomps/public/CMSSW_10_2_0/src/JSON/''')
+* JSON file (in:`/afs/cern.ch/work/a/adthomps/public/CMSSW_10_2_0/src/JSON/`)
   * Cert_315257-315974_13TeV_PromptReco_Collisions18_JSON_MuonPhys.txt (IOV Range 1) (5.27/fb)
   * Cert_316505-317089_13TeV_PromptReco_Collisions18_JSON_MuonPhys.txt (IOV Range 2) (4.925/fb)
   * Cert_318828-319993_13TeV_PromptReco_Collisions18_JSON_MuonPhys.txt (IOV Range 3) (5.651/fb)
-* Filelists (in:'''/afs/cern.ch/work/a/adthomps/public/CMSSW_10_2_0/src/JSON/'''):
+* Filelists (in:`/afs/cern.ch/work/a/adthomps/public/CMSSW_10_2_0/src/JSON/`):
   * SingleMuon_Run2018Av1-315257-315974_PromptReco_ALCARECO.py (IOV Range 1)
   * (IOV Range 2)
   * SingleMuon_Run2018BC_318828-319993_PromptReco_ALCARECO.py (IOV Range 3)
