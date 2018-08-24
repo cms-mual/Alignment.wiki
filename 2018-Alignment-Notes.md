@@ -1,4 +1,4 @@
-# 2018 Alignment for ReReco (CMSSW 10.2.0)
+# 2018 Alignment for ReReco (CMSSW 10.2.1)
 ### Last Updated 2018-08-21
 
 ## Inputs
