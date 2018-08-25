@@ -10,12 +10,11 @@
   * Cert_316505-317089_13TeV_PromptReco_Collisions18_JSON_MuonPhys.txt (IOV Range 2) (4.925/fb)
   * Cert_318828-319993_13TeV_PromptReco_Collisions18_JSON_MuonPhys.txt (IOV Range 3) (5.651/fb)
 * Filelists (in:`/afs/cern.ch/work/a/adthomps/public/CMSSW_10_2_0/src/JSON/`, without /eos/cms here: `/afs/cern.ch/work/r/rymuelle/public/102_alignment/CMSSW_10_2_1/src`):
-  * SingleMuon_Run2018Av1-315257-315974_PromptReco_ALCARECO.py (IOV Range 1)
-  * SingleMuon2018Av3_316505-317089_PromptReco_ALCARECO.py (IOV Range 2)
-  * SingleMuon_Run2018BC_318828-319993_PromptReco_ALCARECO.py (IOV Range 3)
-* Global Tag: 102X_dataRun2_TkAlSummerCamp_SG_v4
-* GPR: /afs/cern.ch/user/s/spiridon/public/gpr2018/GPR_May31_2018
-_SW1010_GT101Tkw22_run2018A_dL4_iter1.db
+  * `SingleMuon_Run2018Av1-315257-315974_PromptReco_ALCARECO.py` (IOV Range 1)
+  * `SingleMuon2018Av3_316505-317089_PromptReco_ALCARECO.py` (IOV Range 2)
+  * `SingleMuon_Run2018BC_318828-319993_PromptReco_ALCARECO.py` (IOV Range 3)
+* Global Tag: `102X_dataRun2_TkAlSummerCamp_SG_v4`
+* GPR: `/afs/cern.ch/user/s/spiridon/public/gpr2018/GPR_May31_2018_SW1010_GT101Tkw22_run2018A_dL4_iter1.db`
 
 ## Outputs
 Output .db:
