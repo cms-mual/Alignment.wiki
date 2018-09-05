@@ -1,5 +1,10 @@
 # 2018 Alignment for ReReco (CMSSW 10.2.1)
-### Last Updated 2018-08-21
+3 payloads to be produced for 3 IOV intervals. Choices based on tracker movement:
+[https://indico.cern.ch/event/688852/contributions/3129667/attachments/1710936/2758816/v114_MB_Trends.pdf](https://indico.cern.ch/event/688852/contributions/3129667/attachments/1710936/2758816/v114_MB_Trends.pdf)
+see also [https://indico.cern.ch/event/688851/contributions/3111619/subcontributions/262241/attachments/1702971/2743183/mm_TkAlignment_PVplots_DataReReco2018ABCD_21Aug.pdf](https://indico.cern.ch/event/688851/contributions/3111619/subcontributions/262241/attachments/1702971/2743183/mm_TkAlignment_PVplots_DataReReco2018ABCD_21Aug.pdf)
+#### Last Updated 2018-09-05
+
+
 
 ## Inputs
 
