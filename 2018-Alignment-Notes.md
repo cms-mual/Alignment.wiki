@@ -12,7 +12,7 @@ Detector | IOV Range | Status
 DT | 1 | [-] DONE (Adrian)
 DT | 2 | SUBMITTED (Dan)
 DT | 3 | -
-CSC | 1 | [x] DONE (Dan) 
+CSC | 1 | [x] DONE (Dan) ; SUBMITTED (Adrian)
 CSC | 2 | - 
 CSC | 3 | - 
 
