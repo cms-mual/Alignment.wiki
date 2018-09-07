@@ -9,9 +9,9 @@ Fall 2018 ReReco Alignment Status
 Detector | IOV Range | Status
 -------- | --------- | ------
 DT | 1 | SUBMITTED (Adrian)
-DT | 2 | (GPR)
-DT | 3 | (GPR)
-CSC | 1 | SUBMITTED (Dan)
+DT | 2 | -
+DT | 3 | -
+CSC | 1 | DONE (Dan)
 CSC | 2 | - 
 CSC | 3 | - 
 
@@ -56,6 +56,8 @@ Output .db:
 #### IOV Range 1
 `./createJobs.py data_CSC-1100-110001_2018Av1-ReReco_CMSSW102_JSON-315257-315974_dataRun2_MuAl_SeptRereco_v1_ 1 data_CSC-1100-110001_2018A-314472-316271_CMSSW101_SingMu_MuAlCalIsoMuv1_101dataRun2PromptTrackAlignAPE_w22_2018_3iter_03.db SingleMuon_Run2018Av1-315257-315974_PromptReco_ALCARECO.py --json Cert_315257-315974_13TeV_PromptReco_Collisions18_JSON_MuonPhys.txt --inputInBlocks -s data_CSC-1100-110001_2018Av1-ReReco_CMSSW102_JSON-315257-315974_dataRun2_MuAl_SeptRereco_v1.sh --validationLabel data_CSC-1100-110001_2018Av1-ReReco_CMSSW102_JSON-315257-315974_dataRun2_MuAl_SeptRereco_v1 --b --user_mail youremail --minTrackPt 30 --maxTrackPt 200 --maxDxy 0.2 --minNCrossedChambers 1 --residualsModel pureGaussian --peakNSigma 1.6 --station123params 111111 --station4params 101111 --cscparams 110001 --useResiduals 1100 --mapplots --curvatureplots --segdiffplots --extraPlots --globalTag 102X_dataRun2_MuAl_SeptRereco_v1 --createAlignNtuple --noCleanUp --noDT --gprcdconnect sqlite_file:GPR_Sept6_2018_SW1021_GT102SeptRereco_IOV1_dL4_iter1.db --gprcd IdealGeometry --is_Alca --T0`
 [Plots for Range 1 (CSC) with GT: dataRun2_TkAlSummerCamp_SG_v4](http://cms-mual.web.cern.ch/cms-mual/tmp/data_CSC-1100-110001_2018Av1-ReReco_CMSSW102_JSON-315257-315974_dataRun2_TkAlSummerCamp_SG_v4_01/data_CSC-1100-110001_2018Av1-ReReco_CMSSW102_JSON-315257-315974_dataRun2_TkAlSummerCamp_SG_v4_01.d.html)
+[Plots for Range 1 (CSC) with GT: 102X_dataRun2_MuAl_SeptRereco_v1](http://cms-mual.web.cern.ch/cms-mual/tmp/data_CSC-1100-110001_2018Av1-ReReco_CMSSW102_JSON-315257-315974_dataRun2_MuAl_SeptRereco_v1_01/data_CSC-1100-110001_2018Av1-ReReco_CMSSW102_JSON-315257-315974_dataRun2_MuAl_SeptRereco_v1_01.d.html)
+
 #### IOV Range 2:
 `./createJobs.py data_CSC-1100-110001_2018Av3-ReReco_CMSSW102_JSON-316505-317089_dataRun2_MuAl_SeptRereco_v1_ 1 data_CSC-1100-110001_2018A-314472-316271_CMSSW101_SingMu_MuAlCalIsoMuv1_101dataRun2PromptTrackAlignAPE_w22_2018_3iter_03.db SingleMuon2018Av3_316505-317089_PromptReco_ALCARECO.py --json Cert_316505-317089_13TeV_PromptReco_Collisions18_JSON_MuonPhys.txt --inputInBlocks -s data_CSC-1100-110001_2018Av3-ReReco_CMSSW102_JSON-316505-317089_dataRun2_MuAl_SeptRereco_v1.sh --validationLabel data_CSC-1100-110001_2018Av3-ReReco_CMSSW102_JSON-316505-317089_dataRun2_MuAl_SeptRereco_v1 --b --user_mail youremail --minTrackPt 30 --maxTrackPt 200 --maxDxy 0.2 --minNCrossedChambers 1 --residualsModel pureGaussian --peakNSigma 1.6 --station123params 111111 --station4params 101111 --cscparams 110001 --useResiduals 1100 --mapplots --curvatureplots --segdiffplots --extraPlots --globalTag 102X_dataRun2_MuAl_SeptRereco_v1 --createAlignNtuple --noCleanUp --noDT --gprcdconnect sqlite_file:GPR_Sept7_2018_SW1021_GT102SeptRereco_IOV2_dL4_iter1.db --gprcd IdealGeometry --is_Alca --T0`
 #### IOV Range 3:
