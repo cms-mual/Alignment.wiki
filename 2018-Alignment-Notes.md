@@ -12,7 +12,7 @@ Detector | IOV Range | Status
 DT | S1: 315257-315974 | [-] DONE (Adrian)
 DT | S2: 316505-317089 | SUBMITTED (Dan)
 DT | S3: 318828-319993 | -
-CSC | S1: 315257-315974 | [x] DONE (Dan) ; SUBMITTED (Adrian)
+CSC | S1: 315257-315974 | [x] DONE (Dan) ; [-] DONE (Adrian)
 CSC | S2: 316505-317089 | SUBMITTED (Adrian) 
 CSC | S3: 318828-319993 | - 
 
