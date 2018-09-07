@@ -1,7 +1,7 @@
 # 2018 Alignment for September ReReco (CMSSW 10_2_1)
 
 3 payloads to be produced for 3 IOV intervals. Choices based on tracker movement, [here](https://indico.cern.ch/event/688852/contributions/3129667/attachments/1710936/2758816/v114_MB_Trends.pdf)
-and [here](https://indico.cern.ch/event/688851/contributions/3111619/subcontributions/262241/attachments/1702971/2743183/mm_TkAlignment_PVplots_DataReReco2018ABCD_21Aug.pdf). See also (https://indico.cern.ch/event/688852/contributions/3128670/subcontributions/263100/attachments/1710097/2756730/talk.pdf)[here] for other TkAl features.
+and [here](https://indico.cern.ch/event/688851/contributions/3111619/subcontributions/262241/attachments/1702971/2743183/mm_TkAlignment_PVplots_DataReReco2018ABCD_21Aug.pdf). See also [here](https://indico.cern.ch/event/688852/contributions/3128670/subcontributions/263100/attachments/1710097/2756730/talk.pdf) for other TkAl features.
 
 #### Last Updated 7 September 2018
 
