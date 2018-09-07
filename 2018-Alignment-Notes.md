@@ -33,6 +33,8 @@ CSC | 3 | -
 * Global Tag: `102X_dataRun2_MuAl_SeptRereco_v1`
 * GPR: 
   * `/afs/cern.ch/user/s/spiridon/public/gpr2018/GPR_Sept6_2018_SW1021_GT102SeptRereco_IOV1_dL4_iter1.db`
+  * `/afs/cern.ch/user/s/spiridon/public/gpr2018/GPR_Sept7_2018_SW1021_GT102SeptRereco_IOV2_dL4_iter1.db`
+  * `/afs/cern.ch/user/s/spiridon/public/gpr2018/GPR_Sept7_2018_SW1021_GT102SeptRereco_IOV3_dL4_iter1.db`
 
 ## Outputs
 Output .db:
