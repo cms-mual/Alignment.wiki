@@ -1,20 +1,32 @@
 # 2018 Alignment for ReReco (CMSSW 10.2.1)
-3 payloads to be produced for 3 IOV intervals. Choices based on tracker movement:
-[https://indico.cern.ch/event/688852/contributions/3129667/attachments/1710936/2758816/v114_MB_Trends.pdf](https://indico.cern.ch/event/688852/contributions/3129667/attachments/1710936/2758816/v114_MB_Trends.pdf)
-see also [https://indico.cern.ch/event/688851/contributions/3111619/subcontributions/262241/attachments/1702971/2743183/mm_TkAlignment_PVplots_DataReReco2018ABCD_21Aug.pdf](https://indico.cern.ch/event/688851/contributions/3111619/subcontributions/262241/attachments/1702971/2743183/mm_TkAlignment_PVplots_DataReReco2018ABCD_21Aug.pdf)
-#### Last Updated 2018-09-05
+3 payloads to be produced for 3 IOV intervals. Choices based on tracker movement, [here](https://indico.cern.ch/event/688852/contributions/3129667/attachments/1710936/2758816/v114_MB_Trends.pdf)
+and [here](https://indico.cern.ch/event/688851/contributions/3111619/subcontributions/262241/attachments/1702971/2743183/mm_TkAlignment_PVplots_DataReReco2018ABCD_21Aug.pdf).
 
+#### Last Updated 6 September 2018
+
+Fall 2018 ReReco Alignment Status
+
+Detector | IOV Range | Status
+-------- | --------- | ------
+DT | 1 | SUBMITTED (Adrian)
+DT | 2 | (GPR)
+DT | 3 | (GPR)
+CSC | 1 | SUBMITTED (Dan)
+CSC | 2 | - 
+CSC | 3 | - 
 
 
 ## Inputs
 
-* Reference Geometry (DT): /afs/cern.ch/cms/CAF/CMSALCA/ALCA_MUONALIGN/www/muonGeometries/2018-06_data_ALCARECO_AlignmentWithRun2018A/data_DT-1100-111111_2018APartial_CMSSW101-JSON_314472-316723_MP_101X_dataRun2_Prompt_TrackAlignAPE_w22_2018_May32_GPR_01.db
-* Reference Geometry (CSC): /afs/cern.ch/cms/CAF/CMSALCA/ALCA_MUONALIGN/www/muonGeometries/2018-06_data_ALCARECO_AlignmentWithRun2018A/data_CSC-1100-110001_2018A-314472-316271_CMSSW101_SingMu_MuAlCalIsoMuv1_101dataRun2PromptTrackAlignAPE_w22_2018_3iter_03.db
+* Reference Geometry (DT): `/afs/cern.ch/cms/CAF/CMSALCA/ALCA_MUONALIGN/www/muonGeometries/2018-06_data_ALCARECO_AlignmentWithRun2018A/data_DT-1100-111111_2018APartial_CMSSW101-JSON_314472-316723_MP_101X_dataRun2_Prompt_TrackAlignAPE_w22_2018_May32_GPR_01.db`
+
+* Reference Geometry (CSC): `/afs/cern.ch/cms/CAF/CMSALCA/ALCA_MUONALIGN/www/muonGeometries/2018-06_data_ALCARECO_AlignmentWithRun2018A/data_CSC-1100-110001_2018A-314472-316271_CMSSW101_SingMu_MuAlCalIsoMuv1_101dataRun2PromptTrackAlignAPE_w22_2018_3iter_03.db`
+
 * JSON file (in:`/afs/cern.ch/work/a/adthomps/public/CMSSW_10_2_0/src/JSON/`)
-  * Cert_315257-315974_13TeV_PromptReco_Collisions18_JSON_MuonPhys.txt (IOV Range 1) (5.27/fb)
-  * Cert_316505-317089_13TeV_PromptReco_Collisions18_JSON_MuonPhys.txt (IOV Range 2) (4.925/fb)
-  * Cert_318828-319993_13TeV_PromptReco_Collisions18_JSON_MuonPhys.txt (IOV Range 3) (5.651/fb)
-* Filelists (in:`/afs/cern.ch/work/a/adthomps/public/CMSSW_10_2_0/src/JSON/`, without /eos/cms here: `/afs/cern.ch/work/r/rymuelle/public/102_alignment/CMSSW_10_2_1/src`):
+  * `Cert_315257-315974_13TeV_PromptReco_Collisions18_JSON_MuonPhys.txt` (IOV Range 1) (5.27/fb)
+  * `Cert_316505-317089_13TeV_PromptReco_Collisions18_JSON_MuonPhys.txt` (IOV Range 2) (4.925/fb)
+  * `Cert_318828-319993_13TeV_PromptReco_Collisions18_JSON_MuonPhys.txt` (IOV Range 3) (5.651/fb)
+* Filelists (in:`/afs/cern.ch/work/a/adthomps/public/CMSSW_10_2_0/src/JSON/`, without `/eos/cms` here: `/afs/cern.ch/work/r/rymuelle/public/102_alignment/CMSSW_10_2_1/src`):
   * `SingleMuon_Run2018Av1-315257-315974_PromptReco_ALCARECO.py` (IOV Range 1)
   * `SingleMuon2018Av3_316505-317089_PromptReco_ALCARECO.py` (IOV Range 2)
   * `SingleMuon_Run2018BC_318828-319993_PromptReco_ALCARECO.py` (IOV Range 3)
