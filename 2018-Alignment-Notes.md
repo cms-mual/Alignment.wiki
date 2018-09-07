@@ -9,12 +9,12 @@ Fall 2018 ReReco Alignment Status
 
 Detector | IOV Range | Status
 -------- | --------- | ------
-DT | 1 | [-] DONE (Adrian)
-DT | 2 | SUBMITTED (Dan)
-DT | 3 | -
-CSC | 1 | [x] DONE (Dan) ; SUBMITTED (Adrian)
-CSC | 2 | - 
-CSC | 3 | - 
+DT | S1: 315257-315974 | [-] DONE (Adrian)
+DT | S2: 316505-317089 | SUBMITTED (Dan)
+DT | S3: 318828-319993 | -
+CSC | S1: 315257-315974 | [x] DONE (Dan) ; SUBMITTED (Adrian)
+CSC | S2: 316505-317089 | SUBMITTED (Adrian) 
+CSC | S3: 318828-319993 | - 
 
 ### Notes
 
