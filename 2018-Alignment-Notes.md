@@ -7,14 +7,14 @@ and [here](https://indico.cern.ch/event/688851/contributions/3111619/subcontribu
 
 Fall 2018 ReReco Alignment Status
 
-Detector | IOV Range | Status
--------- | --------- | ------
-DT | S1: 315257-315974 | [g] DONE (Adrian)
-DT | S2: 316505-317089 | [g] DONE (Dan)
-DT | S3: 318828-319993 | SUBMITTED (Ryan)
-CSC | S1: 315257-315974 | [x] DONE (Dan) ; [g] DONE (Adrian)
-CSC | S2: 316505-317089 | DONE [g] (Adrian) 
-CSC | S3: 318828-319993 | SUBMITTED (Ryan) 
+Detector | IOV Range | Status | Plots
+-------- | --------- | ------ | -----
+DT | S1: 315257-315974 | [g] DONE (Adrian) | [link](http://cms-mual.web.cern.ch/cms-mual/tmp/data_DT-1100-111111_2018Av1-ReReco_CMSSW102_JSON-315257-315974_dataRun2_MuAl_SeptRereco_v1_01/data_DT-1100-111111_2018Av1-ReReco_CMSSW102_JSON-315257-315974_dataRun2_MuAl_SeptRereco_v1_01.d.html)
+DT | S2: 316505-317089 | [g] DONE (Dan) |
+DT | S3: 318828-319993 | SUBMITTED (Ryan) |
+CSC | S1: 315257-315974 | [x] DONE (Dan) ; [g] DONE (Adrian) |
+CSC | S2: 316505-317089 | DONE [g] (Adrian) |
+CSC | S3: 318828-319993 | SUBMITTED (Ryan) |
 
 ### Notes
 
