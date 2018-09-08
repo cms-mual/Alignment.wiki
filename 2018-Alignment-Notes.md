@@ -10,7 +10,7 @@ Fall 2018 ReReco Alignment Status
 Detector | IOV Range | Status
 -------- | --------- | ------
 DT | S1: 315257-315974 | [g] DONE (Adrian)
-DT | S2: 316505-317089 | SUBMITTED (Dan)
+DT | S2: 316505-317089 | [g] DONE (Dan)
 DT | S3: 318828-319993 | SUBMITTED (Ryan)
 CSC | S1: 315257-315974 | [x] DONE (Dan) ; [g] DONE (Adrian)
 CSC | S2: 316505-317089 | SUBMITTED (Adrian) 
@@ -18,8 +18,10 @@ CSC | S3: 318828-319993 | SUBMITTED (Ryan)
 
 ### Notes
 
-- CSC for IOV #1 is 'off'.  Further investigation is underway.
+- CSC for IOV #1 is 'off'.  Further investigation is underway. 
+    - Results from Adrian seem okay.  Possible issue in Dan's effort is failed job(s).
 - DT for IOV #1 looks fine.
+- DR for IOV #2 looks fine.
 
 ## Inputs
 
@@ -54,7 +56,8 @@ Output .db:
 
 #### IOV Range 2:
 `./createJobs.py data_DT-1100-111111_2018Av3-ReReco_CMSSW102_JSON-316505-317089_dataRun2_MuAl_SeptRereco_v1_ 1 data_DT-1100-111111_2018APartial_CMSSW101-JSON_314472-316723_MP_101X_dataRun2_Prompt_TrackAlignAPE_w22_2018_May32_GPR_01.db SingleMuon2018Av3_316505-317089_PromptReco_ALCARECO.py --json Cert_316505-317089_13TeV_PromptReco_Collisions18_JSON_MuonPhys.txt --inputInBlocks -s data_DT-1100-111111_2018Av3-ReReco_CMSSW102_JSON-316505-317089_dataRun2_MuAl_SeptRereco_v1.sh --validationLabel data_DT-1100-111111_2018Av3-ReReco_CMSSW102_JSON-316505-317089_dataRun2_MuAl_SeptRereco_v1 --b --user_mail youremail --minTrackPt 30 --maxTrackPt 200 --maxDxy 0.2 --minNCrossedChambers 1 --residualsModel pureGaussian --peakNSigma 1.6 --station123params 111111 --station4params 101111 --cscparams 110001 --useResiduals 1100 --mapplots --curvatureplots --segdiffplots --extraPlots --globalTag 102X_dataRun2_MuAl_SeptRereco_v1 --createAlignNtuple --noCleanUp --noCSC --gprcdconnect sqlite_file:GPR_Sept7_2018_SW1021_GT102SeptRereco_IOV2_dL4_iter1.db --gprcd IdealGeometry --is_Alca --T0`  
-[Plots for range 2 (DT) with GT: dataRun2_TkAlSummerCamp_SG_v4](http://cms-mual.web.cern.ch/cms-mual/tmp/data_DT-1100-111111_2018Av3-ReReco_CMSSW102_JSON-316505-317089_dataRun2_TkAlSummerCamp_SG_v4_01/data_DT-1100-111111_2018Av3-ReReco_CMSSW102_JSON-316505-317089_dataRun2_TkAlSummerCamp_SG_v4_01.d.html).
+[Plots for range 2 (DT) with GT: dataRun2_TkAlSummerCamp_SG_v4](http://cms-mual.web.cern.ch/cms-mual/tmp/data_DT-1100-111111_2018Av3-ReReco_CMSSW102_JSON-316505-317089_dataRun2_TkAlSummerCamp_SG_v4_01/data_DT-1100-111111_2018Av3-ReReco_CMSSW102_JSON-316505-317089_dataRun2_TkAlSummerCamp_SG_v4_01.d.html)  
+[Plots for range 2 (DR) with GT: 102X_dataRun2_MuAl_SeptRereco_v1](http://cms-mual.web.cern.ch/cms-mual/tmp/data_DT-1100-111111_2018Av3-ReReco_CMSSW102_JSON-316505-317089_dataRun2_MuAl_SeptRereco_v1_01/data_DT-1100-111111_2018Av3-ReReco_CMSSW102_JSON-316505-317089_dataRun2_MuAl_SeptRereco_v1_01.d.html)
 
 #### IOV Range 3:
 `./createJobs.py data_DT-1100-111111_2018BC-ReReco_CMSSW102_JSON-318828-319993_dataRun2_MuAl_SeptRereco_v1_ 1 data_DT-1100-111111_2018APartial_CMSSW101-JSON_314472-316723_MP_101X_dataRun2_Prompt_TrackAlignAPE_w22_2018_May32_GPR_01.db SingleMuon_Run2018BC_318828-319993_PromptReco_ALCARECO.py --json Cert_318828-319993_13TeV_PromptReco_Collisions18_JSON_MuonPhys.txt --inputInBlocks -s data_DT-1100-111111_2018BC-ReReco_CMSSW102_JSON-318828-319993_dataRun2_MuAl_SeptRereco_v1.sh --validationLabel data_DT-1100-111111_2018BC-ReReco_CMSSW102_JSON-318828-319993_dataRun2_MuAl_SeptRereco_v1 --b --user_mail youremail --minTrackPt 30 --maxTrackPt 200 --maxDxy 0.2 --minNCrossedChambers 1 --residualsModel pureGaussian --peakNSigma 1.6 --station123params 111111 --station4params 101111 --cscparams 110001 --useResiduals 1100 --mapplots --curvatureplots --segdiffplots --extraPlots --globalTag 102X_dataRun2_MuAl_SeptRereco_v1 --createAlignNtuple --noCleanUp --noCSC --gprcdconnect sqlite_file:GPR_Sept7_2018_SW1021_GT102SeptRereco_IOV3_dL4_iter1.db --gprcd IdealGeometry --is_Alca --T0`
