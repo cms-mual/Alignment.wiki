@@ -3,14 +3,14 @@
 3 payloads to be produced for 3 IOV intervals. Choices based on tracker movement, [here](https://indico.cern.ch/event/688852/contributions/3129667/attachments/1710936/2758816/v114_MB_Trends.pdf)
 and [here](https://indico.cern.ch/event/688851/contributions/3111619/subcontributions/262241/attachments/1702971/2743183/mm_TkAlignment_PVplots_DataReReco2018ABCD_21Aug.pdf). See also [here](https://indico.cern.ch/event/688852/contributions/3128670/subcontributions/263100/attachments/1710097/2756730/talk.pdf) for other TkAl features.
 
-#### Last Updated 7 September 2018
+#### Last Updated 10 September 2018
 
 Fall 2018 ReReco Alignment Status
 
 Detector | IOV Range | Status | Comparison Plots
 -------- | --------- | ------ | -----
 DT | S1: 315257-315974 | [g] DONE (Adrian) | [link](http://cms-mual.web.cern.ch/cms-mual/tmp/data_DT-1100-111111_2018Av1-ReReco_CMSSW102_JSON-315257-315974_dataRun2_MuAl_SeptRereco_v1_01/data_DT-1100-111111_2018Av1-ReReco_CMSSW102_JSON-315257-315974_dataRun2_MuAl_SeptRereco_v1_01.d.html)
-DT | S2: 316505-317089 | [g] DONE (Dan) | [link](http://cms-mual.web.cern.ch/cms-mual/tmp/data_DT-1100-111111_2018Av3-ReReco_CMSSW102_JSON-316505-317089_dataRun2_MuAl_SeptRereco_v1_01/data_DT-1100-111111_2018Av3-ReReco_CMSSW102_JSON-316505-317089_dataRun2_MuAl_SeptRereco_v1_01.d.html)
+DT | S2: 316505-317089 | [~] DONE (Dan) | [link](http://cms-mual.web.cern.ch/cms-mual/tmp/data_DT-1100-111111_2018Av3-ReReco_CMSSW102_JSON-316505-317089_dataRun2_MuAl_SeptRereco_v1_01/data_DT-1100-111111_2018Av3-ReReco_CMSSW102_JSON-316505-317089_dataRun2_MuAl_SeptRereco_v1_01.d.html)
 DT | S3: 318828-319993 | SUBMITTED (Ryan) |
 CSC | S1: 315257-315974 | [x] DONE (Dan) ; [g] DONE (Adrian) | [link](http://cms-mual.web.cern.ch/cms-mual/tmp/data_CSC-1100-110001_2018Av1-ReReco_CMSSW102_JSON-315257-315974_dataRun2_MuAl_SeptRereco_v1_01/data_CSC-1100-110001_2018Av1-ReReco_CMSSW102_JSON-315257-315974_dataRun2_MuAl_SeptRereco_v1_01.d.html)
 CSC | S2: 316505-317089 | DONE [g] (Adrian) | [link](http://cms-mual.web.cern.ch/cms-mual/tmp/data_CSC-1100-110001_2018Av3-ReReco_CMSSW102_JSON-316505-317089_dataRun2_MuAl_SeptRereco_v1_01/data_CSC-1100-110001_2018Av3-ReReco_CMSSW102_JSON-316505-317089_dataRun2_MuAl_SeptRereco_v1_01.d.html)
@@ -21,7 +21,9 @@ CSC | S3: 318828-319993 | SUBMITTED (Ryan) |
 - CSC for IOV #1 is 'off'.  Further investigation is underway. 
     - Results from Adrian seem okay.  Possible issue in Dan's effort is failed job(s).
 - DT for IOV #1 looks fine.
-- DR for IOV #2 looks fine.
+- DT for IOV #2 looks suspicious.
+
+_Possible issue with Dan's environment, testing underway_
 
 ## Inputs
 
