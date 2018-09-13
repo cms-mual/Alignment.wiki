@@ -1,16 +1,17 @@
-json file location:  
+#### JSON file location:  
 `/afs/cern.ch/cms/CAF/CMSCOMM/COMM_DQM/certification/Collisions18/13TeV/PromptReco/Cert_314472-316271_13TeV_PromptReco_Collisions18_JSON.txt`
 
-DB location:  
+#### DB location:  
 `/afs/cern.ch/cms/CAF/CMSALCA/ALCA_MUONALIGN/www/muonGeometries/`
 
-Validation Browser Directory:  
+#### Validation Browser Directory:  
 `/afs/cern.ch/cms/CAF/CMSALCA/ALCA_MUONALIGN/www/browser_plots/validation`
 
-Validation Browser URL:  [cms-mual](http://cms-mual.web.cern.ch/cms-mual/browser/#)
+#### Validation Browser URL:  
+[cms-mual](http://cms-mual.web.cern.ch/cms-mual/browser/#)
 
+#### BrilCalc
 
-brilcalc:
 ```
  brilcalc lumi -i  Cert_314472-316271_13TeV_PromptReco_Collisions18_JSON_v2.txt -u /fb
 ```
@@ -23,8 +24,7 @@ pip install --install-option="--prefix=$HOME/.local" brilws
 pip show brilws
 ```
 
-
-dasgoclient:
+#### DASGOCLIENT
 
 be sure to voms-proxy-init -voms cms !!!
 
@@ -38,3 +38,27 @@ Calculate file percentage at T2_CH_CERN:
 2. dasgoclient -query="file dataset=/SingleMuon/Run2018A-MuAlCalIsolatedMu-PromptReco-v1/ALCARECO" | wc 
 ```
 divide 1 by 2
+
+### Condition uploading:
+Get the latest uploader script (although this should be included in CMSSW somewhere, which is preferable over the TWiki source...)
+
+```wget https://twiki.cern.ch/twiki/pub/CMS/ConditionUploader/uploadConditions.py.txt```
+
+Then do `mv uploadConditions.py.txt upload conditions.py && chmod +x uploadConditions.py` to make the script usable.
+Point it at a .db which has an accompanying .txt file with the config;
+e.g.,
+`uploadConditions.py file.db` after making `file.txt`:
+
+```in file.txt```
+
+```
+{
+   "destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS",
+   "destinationTags": {
+       "DTAlignment_v14_offline": {}
+   },
+   "inputTag": "DTAlignmentRcd",
+   "since": 313041,
+   "userText": "First out of three payloads for Muon Alignment ReReco, derived on ~5.27/fb"
+}
+```
