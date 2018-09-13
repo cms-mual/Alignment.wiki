@@ -61,7 +61,10 @@ _Possible issue with Dan's environment, testing underway_
   * `/afs/cern.ch/user/s/spiridon/public/gpr2018/GPR_Sept7_2018_SW1021_GT102SeptRereco_IOV3_dL4_iter1.db`
 
 ## Outputs
-Output .db:
+All `.db` and supporting datatypes stored in
+```
+/afs/cern.ch/cms/CAF/CMSALCA/ALCA_MUONALIGN/www/muonGeometries/ReReco2018
+```
 
 ## Commands
 ### DT
