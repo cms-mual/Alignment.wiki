@@ -3,9 +3,23 @@
 3 payloads to be produced for 3 IOV intervals. Choices based on tracker movement, [here](https://indico.cern.ch/event/688852/contributions/3129667/attachments/1710936/2758816/v114_MB_Trends.pdf)
 and [here](https://indico.cern.ch/event/688851/contributions/3111619/subcontributions/262241/attachments/1702971/2743183/mm_TkAlignment_PVplots_DataReReco2018ABCD_21Aug.pdf). See also [here](https://indico.cern.ch/event/688852/contributions/3128670/subcontributions/263100/attachments/1710097/2756730/talk.pdf) for other TkAl features.
 
-#### Last Updated 11 September 2018
+#### Last Updated 13 September 2018
 
 Fall 2018 ReReco Alignment Status
+Status update 9/13: conditions uploaded
+#### Target Tags
+* DTAlignment_v14_offline
+* CSCAlignment_v12_offline
+* DTAlignmentErrorExtended_6x6_v4_offline
+* [keeping same CSC APE]
+* GlobalAlignment_v12_offline
+
+Payload # | IOV Range for Alignment Algo | Payload Since in upload
+--------- | ---------------------------- | -----------------------
+S1 | 315257-315974 | 313041
+S2 | 316505-317089 | 316505
+S3 | 318828-319993 | 318228
+
 
 Detector | IOV Range | Status | Comparison Plots
 -------- | --------- | ------ | -----
@@ -14,7 +28,7 @@ DT | S2: 316505-317089 | [~] DONE (Dan) [g] DONE (Adrian) | [link](http://cms-mu
 DT | S3: 318828-319993 | [g] DONE (Ryan) | [link](http://muon-alignment-rymuelle.web.cern.ch/muon-alignment-rymuelle/data_DT-1100-111111_2018BC-ReReco_CMSSW102_JSON-318828-319993_dataRun2_MuAl_SeptRereco_v1_01/data_DT-1100-111111_2018BC-ReReco_CMSSW102_JSON-318828-319993_dataRun2_MuAl_SeptRereco_v1_01.d.html)
 CSC | S1: 315257-315974 | [x] DONE (Dan) ; [g] DONE (Adrian) | [link](http://cms-mual.web.cern.ch/cms-mual/tmp/data_CSC-1100-110001_2018Av1-ReReco_CMSSW102_JSON-315257-315974_dataRun2_MuAl_SeptRereco_v1_01/data_CSC-1100-110001_2018Av1-ReReco_CMSSW102_JSON-315257-315974_dataRun2_MuAl_SeptRereco_v1_01.d.html)
 CSC | S2: 316505-317089 | DONE [g] (Adrian) | [link](http://cms-mual.web.cern.ch/cms-mual/tmp/data_CSC-1100-110001_2018Av3-ReReco_CMSSW102_JSON-316505-317089_dataRun2_MuAl_SeptRereco_v1_01/data_CSC-1100-110001_2018Av3-ReReco_CMSSW102_JSON-316505-317089_dataRun2_MuAl_SeptRereco_v1_01.d.html)
-CSC | S3: 318828-319993 | SUBMITTED (Ryan) |
+CSC | S3: 318828-319993 | SUBMITTED (Ryan) | [link](http://muon-alignment-rymuelle.web.cern.ch/muon-alignment-rymuelle/data_CSC-1100-110001_2018BC-ReReco_CMSSW102_JSON-318828-319993_dataRun2_MuAl_SeptRereco_v1_01/data_CSC-1100-110001_2018BC-ReReco_CMSSW102_JSON-318828-319993_dataRun2_MuAl_SeptRereco_v1_01.d.html)
 
 ### Notes
 
@@ -22,6 +36,7 @@ CSC | S3: 318828-319993 | SUBMITTED (Ryan) |
     - Results from Adrian seem okay.  Possible issue in Dan's effort is failed job(s).
 - DT for IOV #1 looks fine.
 - DT for IOV #2 looks suspicious.
+- DT for IOV #2, CSC IOV #1 looks okay for Adrian
 
 _Possible issue with Dan's environment, testing underway_
 
