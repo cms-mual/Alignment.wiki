@@ -91,3 +91,21 @@ Output .db:
 
 #### IOV Range 3:
 `./createJobs.py data_CSC-1100-110001_2018BC-ReReco_CMSSW102_JSON-318828-319993_dataRun2_MuAl_SeptRereco_v1_ 1 data_CSC-1100-110001_2018A-314472-316271_CMSSW101_SingMu_MuAlCalIsoMuv1_101dataRun2PromptTrackAlignAPE_w22_2018_3iter_03.db SingleMuon_Run2018BC_318828-319993_PromptReco_ALCARECO.py --json Cert_318828-319993_13TeV_PromptReco_Collisions18_JSON_MuonPhys.txt --inputInBlocks -s data_CSC-1100-110001_2018BC-ReReco_CMSSW102_JSON-318828-319993_dataRun2_MuAl_SeptRereco_v1.sh --validationLabel data_CSC-1100-110001_2018BC-ReReco_CMSSW102_JSON-318828-319993_dataRun2_MuAl_SeptRereco_v1 --b --user_mail youremail --minTrackPt 30 --maxTrackPt 200 --maxDxy 0.2 --minNCrossedChambers 1 --residualsModel pureGaussian --peakNSigma 1.6 --station123params 111111 --station4params 101111 --cscparams 110001 --useResiduals 1100 --mapplots --curvatureplots --segdiffplots --extraPlots --globalTag 102X_dataRun2_MuAl_SeptRereco_v1 --createAlignNtuple --noCleanUp --noDT --gprcdconnect sqlite_file:GPR_Sept7_2018_SW1021_GT102SeptRereco_IOV3_dL4_iter1.db --gprcd IdealGeometry --is_Alca --T0`
+
+### Condition uploading:
+Get the latest uploader script (although this should be included in CMSSW somewhere, which is preferable over the TWiki source...)
+`wget https://twiki.cern.ch/twiki/pub/CMS/ConditionUploader/uploadConditions.py.txt`
+Then do `mv uploadConditions.py.txt upload conditions.py && chmod +x uploadConditions.py` to make the script usable.
+Point it at a .db which has an accompanying .txt file with the config;
+e.g.,
+`uploadConditions.py file.db` after making `file.txt`:
+`in file.txt`
+`{
+   "destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS",
+   "destinationTags": {
+       "DTAlignment_v14_offline": {}
+   },
+   "inputTag": "DTAlignmentRcd",
+   "since": 313041,
+   "userText": "First out of three payloads for Muon Alignment ReReco, derived on ~5.27/fb"
+}`
