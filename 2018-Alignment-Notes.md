@@ -99,7 +99,9 @@ Then do `mv uploadConditions.py.txt upload conditions.py && chmod +x uploadCondi
 Point it at a .db which has an accompanying .txt file with the config;
 e.g.,
 `uploadConditions.py file.db` after making `file.txt`:
+
 `in file.txt`
+
 `{
    "destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS",
    "destinationTags": {
