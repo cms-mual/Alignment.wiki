@@ -94,7 +94,9 @@ Output .db:
 
 ### Condition uploading:
 Get the latest uploader script (although this should be included in CMSSW somewhere, which is preferable over the TWiki source...)
+
 ```wget https://twiki.cern.ch/twiki/pub/CMS/ConditionUploader/uploadConditions.py.txt```
+
 Then do `mv uploadConditions.py.txt upload conditions.py && chmod +x uploadConditions.py` to make the script usable.
 Point it at a .db which has an accompanying .txt file with the config;
 e.g.,
