@@ -6,7 +6,7 @@ and [here](https://indico.cern.ch/event/688851/contributions/3111619/subcontribu
 #### Last Updated 13 September 2018
 
 Fall 2018 ReReco Alignment Status
-Status update 9/13: conditions uploaded
+Status update 9/13: conditions uploaded, PENDING FULL TRACK VALIDATION / INTERNAL VALIDATION
 #### Target Tags
 * DTAlignment_v14_offline
 * CSCAlignment_v12_offline
