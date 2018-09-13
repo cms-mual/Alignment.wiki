@@ -94,7 +94,7 @@ Output .db:
 
 ### Condition uploading:
 Get the latest uploader script (although this should be included in CMSSW somewhere, which is preferable over the TWiki source...)
-`wget https://twiki.cern.ch/twiki/pub/CMS/ConditionUploader/uploadConditions.py.txt`
+```wget https://twiki.cern.ch/twiki/pub/CMS/ConditionUploader/uploadConditions.py.txt```
 Then do `mv uploadConditions.py.txt upload conditions.py && chmod +x uploadConditions.py` to make the script usable.
 Point it at a .db which has an accompanying .txt file with the config;
 e.g.,
@@ -102,7 +102,8 @@ e.g.,
 
 ```in file.txt```
 
-```{
+```
+{
    "destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS",
    "destinationTags": {
        "DTAlignment_v14_offline": {}
@@ -110,4 +111,5 @@ e.g.,
    "inputTag": "DTAlignmentRcd",
    "since": 313041,
    "userText": "First out of three payloads for Muon Alignment ReReco, derived on ~5.27/fb"
-}```
+}
+```
