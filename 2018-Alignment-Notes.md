@@ -28,7 +28,7 @@ DT | S2: 316505-317089 | [~] DONE (Dan) [g] DONE (Adrian) | [link](http://cms-mu
 DT | S3: 318828-319993 | [g] DONE (Ryan) | [link](http://cms-mual.web.cern.ch/cms-mual/tmp/data_DT-1100-111111_2018BC-ReReco_CMSSW102_JSON-318828-319993_dataRun2_MuAl_SeptRereco_v1_01/data_DT-1100-111111_2018BC-ReReco_CMSSW102_JSON-318828-319993_dataRun2_MuAl_SeptRereco_v1_01.d.html)
 CSC | S1: 315257-315974 | [x] DONE (Dan) ; [g] DONE (Adrian) | [link](http://cms-mual.web.cern.ch/cms-mual/tmp/data_CSC-1100-110001_2018Av1-ReReco_CMSSW102_JSON-315257-315974_dataRun2_MuAl_SeptRereco_v1_01/data_CSC-1100-110001_2018Av1-ReReco_CMSSW102_JSON-315257-315974_dataRun2_MuAl_SeptRereco_v1_01.d.html)
 CSC | S2: 316505-317089 | DONE [g] (Adrian) | [link](http://cms-mual.web.cern.ch/cms-mual/tmp/data_CSC-1100-110001_2018Av3-ReReco_CMSSW102_JSON-316505-317089_dataRun2_MuAl_SeptRereco_v1_01/data_CSC-1100-110001_2018Av3-ReReco_CMSSW102_JSON-316505-317089_dataRun2_MuAl_SeptRereco_v1_01.d.html)
-CSC | S3: 318828-319993 | SUBMITTED (Ryan) | [link](http://cms-mual.web.cern.ch/cms-mual/tmp/data_CSC-1100-110001_2018BC-ReReco_CMSSW102_JSON-318828-319993_dataRun2_MuAl_SeptRereco_v1_01/data_CSC-1100-110001_2018BC-ReReco_CMSSW102_JSON-318828-319993_dataRun2_MuAl_SeptRereco_v1_01.d.html)
+CSC | S3: 318828-319993 | DONE [g] (Ryan) | [link](http://cms-mual.web.cern.ch/cms-mual/tmp/data_CSC-1100-110001_2018BC-ReReco_CMSSW102_JSON-318828-319993_dataRun2_MuAl_SeptRereco_v1_01/data_CSC-1100-110001_2018BC-ReReco_CMSSW102_JSON-318828-319993_dataRun2_MuAl_SeptRereco_v1_01.d.html)
 
 ### Notes
 
@@ -37,6 +37,7 @@ CSC | S3: 318828-319993 | SUBMITTED (Ryan) | [link](http://cms-mual.web.cern.ch/
 - DT for IOV #1 looks fine.
 - DT for IOV #2 looks suspicious.
 - DT for IOV #2, CSC IOV #1 looks okay for Adrian
+- Post-analysis update: All IOVs checked out and understood. Problems with alignment were compiler/CMSSW related.
 
 _Possible issue with Dan's environment, testing underway_
 
