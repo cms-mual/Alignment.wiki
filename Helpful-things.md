@@ -70,7 +70,7 @@ e.g.,
 }
 ```
 
-##XRDCP redirectors:
+#### XRDCP redirectors:
 
 FNAL: root://cmsxrootd.fnal.gov//store/foo/bar
 
