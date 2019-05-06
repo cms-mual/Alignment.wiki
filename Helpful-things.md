@@ -69,3 +69,9 @@ e.g.,
    "userText": "First out of three payloads for Muon Alignment ReReco, derived on ~5.27/fb"
 }
 ```
+
+##XRDCP redirectors:
+
+FNAL: root://cmsxrootd.fnal.gov//store/foo/bar
+
+Global: root://cmsxrootd.fnal.gov//
