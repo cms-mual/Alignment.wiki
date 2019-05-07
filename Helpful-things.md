@@ -75,3 +75,7 @@ e.g.,
 FNAL: root://cmsxrootd.fnal.gov//store/foo/bar
 
 Global: root://cmsxrootd.fnal.gov//
+
+
+#### Group Fuse Mount Path:
+/eos/cms/store/group/alca_muonalign
