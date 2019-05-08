@@ -18,7 +18,6 @@ After running ~/PlottingTools/RunPlotting.sh, the comparison plots get uploaded 
 ```http://cms-mual.web.cern.ch/cms-mual/tmp/<xml_name>```
 
 #### BrilCalc
-
 ```
  brilcalc lumi -i  Cert_314472-316271_13TeV_PromptReco_Collisions18_JSON_v2.txt -u /fb
 ```
@@ -30,6 +29,7 @@ pip uninstall -y brilws
 pip install --install-option="--prefix=$HOME/.local" brilws
 pip show brilws
 ```
+[Brilcalc Quick Start guide](https://twiki.cern.ch/twiki/bin/viewauth/CMS/BrilcalcQuickStart)
 
 #### DASGOCLIENT
 
