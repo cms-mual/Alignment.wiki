@@ -10,7 +10,7 @@
 | cmsglimpse | CMSSW code search | cmsglimpse “performT0Corr” \| grep ".py" |
 | scram b -j<#cores> | Compile code in CMS environment | scram b -j8 (8 cores)|
 | bjobs | List running / pending jobs and their status | |
-| bkill -u <username> 0 | Kill all CAF jobs | |
+| bkill -u [username] 0 | Kill all CAF jobs | |
 | edmDumpEventContent | Show the structure of an EDM format ROOT file | |
 | conddb --db sqlitefile.db listTags | List the names of tags and records in an sqlite file | conddb --db inertGlobalPositionRcd.StdTags.1000p3.db listTags |
 | conddb --db sqlitefile.db list <TagName> | List specific tag information | |
