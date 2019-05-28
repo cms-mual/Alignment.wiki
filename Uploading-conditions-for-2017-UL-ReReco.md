@@ -75,3 +75,12 @@ Looking at whats in data_DT_short.db again, we should see the whole history, wit
 `conddb --db data_DT_short.db list DTAlignmentRcd `
 
 Try `conddb diff DTAlignment_v14_offline DTAlignmentRcd --destdb data_DT_short.db` to see the difference in the new tag. 
+
+> Range               pro::DTAlignment_v14_offline Payload      data_DT_short.db::DTAlignmentRcd Payload
+> ------------------  ----------------------------------------  ----------------------------------------
+> [1, 297049)         =                                         =
+> [297049, 300817)    cbbf431b2ad8aab5d570070bd889d9c04fc21311  a96ff5d1c0695c474424099048dd30253be30877
+> [300817, 302131)    cbbf431b2ad8aab5d570070bd889d9c04fc21311  113e8bcb0d359ba5714a961909c47c4564d3dd7d
+> [302131, 304000)    2e8d0cea957f4855541d0209b69404ccf23509a8  113e8bcb0d359ba5714a961909c47c4564d3dd7d
+> [304000, 307082)    2e8d0cea957f4855541d0209b69404ccf23509a8  83998ac5dd182c22e7dde0bc33edbe1357258aeb
+> [307082, Infinity)  =                                         =
