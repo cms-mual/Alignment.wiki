@@ -55,24 +55,23 @@ You will see a list of Runs, Payloads, and Object Types. You should see it stops
 
 Ok, now lets append our new DBs at the right spot:
 
-'conddb_import -c sqlite:data_DT_short.db -f  sqlite:data_DT-1100-111111_2017UL_IOV1_CMSSW105_JSON-297099-300817_dataRun2_MuAl_v2_01.db -i DTAlignmentRcd -t DTAlignmentRcd -b 297049 -e 300817'
-'conddb_import -c sqlite:data_DT_short.db -f  sqlite:data_DT-1100-111111_2017UL_IOV2_CMSSW105_JSON-302131-304000_dataRun2_MuAl_v1_01.db -i DTAlignmentRcd -t DTAlignmentRcd -b 300817 -e 304000'
-'conddb_import -c sqlite:data_DT_short.db -f  sqlite:data_DT-1100-111111_2017UL_IOV3_CMSSW105_JSON-304062-305967_dataRun2_MuAl_v1_01.db -i DTAlignmentRcd -t DTAlignmentRcd -b 304000'
+`conddb_import -c sqlite:data_DT_short.db -f  sqlite:data_DT-1100-111111_2017UL_IOV1_CMSSW105_JSON-297099-300817_dataRun2_MuAl_v2_01.db -i DTAlignmentRcd -t DTAlignmentRcd -b 297049 -e 300817`
+`conddb_import -c sqlite:data_DT_short.db -f  sqlite:data_DT-1100-111111_2017UL_IOV2_CMSSW105_JSON-302131-304000_dataRun2_MuAl_v1_01.db -i DTAlignmentRcd -t DTAlignmentRcd -b 300817 -e 304000`
+`conddb_import -c sqlite:data_DT_short.db -f  sqlite:data_DT-1100-111111_2017UL_IOV3_CMSSW105_JSON-304062-305967_dataRun2_MuAl_v1_01.db -i DTAlignmentRcd -t DTAlignmentRcd -b 304000`
 
 Trying this again:
 `conddb --db data_DT_short.db list DTAlignmentRcd `
 
 You should see new tags added in. Now lets add 2018 back in by downloading the after 2017 IOVs:
 
-'conddb_import -c sqlite_file:data_DT_2018.db -f frontier://FrontierProd/CMS_CONDITIONS -i DTAlignment_v14_offline -t DTAlignmentRcd -b 307082'
+`conddb_import -c sqlite_file:data_DT_2018.db -f frontier://FrontierProd/CMS_CONDITIONS -i DTAlignment_v14_offline -t DTAlignmentRcd -b 307082`
 
-'conddb --db data_DT_2018.db list DTAlignmentRcd'
+`conddb --db data_DT_2018.db list DTAlignmentRcd`
 
-'conddb_import -c sqlite:data_DT_short.db -f  sqlite:data_DT_2018.db -i DTAlignmentRcd -t DTAlignmentRcd'
+`conddb_import -c sqlite:data_DT_short.db -f  sqlite:data_DT_2018.db -i DTAlignmentRcd -t DTAlignmentRcd`
 
 Looking at whats in data_DT_short.db again, we should see the whole history, with new IOVs in the right spots. 
 
 `conddb --db data_DT_short.db list DTAlignmentRcd `
 
-Try 'conddb diff DTAlignment_v14_offline DTAlignmentRcd --destdb data_DT_short.db' to see the difference in the new tag. 
-
+Try `conddb diff DTAlignment_v14_offline DTAlignmentRcd --destdb data_DT_short.db` to see the difference in the new tag. 
