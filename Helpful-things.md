@@ -79,3 +79,8 @@ Global: root://cmsxrootd.fnal.gov//
 
 #### Group Fuse Mount Path:
 /eos/cms/store/group/alca_muonalign
+
+
+#### Get a new Grid Cert:
+
+https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookStartingGrid#BasicGrid
