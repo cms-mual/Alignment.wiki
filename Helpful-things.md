@@ -47,11 +47,11 @@ Calculate file percentage at T2_CH_CERN:
 divide 1 by 2
 
 ## Condition Uploading and AlCa/DB Contact Information:
-* Tutorial for AlCaDB contacts: https://indico.cern.ch/event/828624/
-* *  [Tags and Global Tags in CondDB](https://indico.cern.ch/event/828624/contributions/3468467/attachments/1863420/3063730/talk1_-_AlCa_DB_tutorial_introduction_2019.pdf)
-* * [Conditions Navigation](https://indico.cern.ch/event/828624/contributions/3468479/attachments/1863653/3063714/talk2_-_condition_navigation_2019.pdf)
-* * [Payload releases and their inclusion in GTs](https://indico.cern.ch/event/828624/contributions/3468660/attachments/1863655/3063691/talk3_-_new_payloads__release_to_db_and_inclusion_in_global_tag_2019.pdf)
-* * [Hands-on Session](https://indico.cern.ch/event/828624/contributions/3468661/attachments/1863657/3063693/talk4_-_hands_on_tutorial_2019.pdf)
+Tutorial for AlCaDB contacts (Indico - all talks) [https://indico.cern.ch/event/828624/](https://indico.cern.ch/event/828624/)
+  *  [Tags and Global Tags in CondDB](https://indico.cern.ch/event/828624/contributions/3468467/attachments/1863420/3063730/talk1_-_AlCa_DB_tutorial_introduction_2019.pdf)
+  * [Conditions Navigation](https://indico.cern.ch/event/828624/contributions/3468479/attachments/1863653/3063714/talk2_-_condition_navigation_2019.pdf)
+  * [Payload releases and their inclusion in GTs](https://indico.cern.ch/event/828624/contributions/3468660/attachments/1863655/3063691/talk3_-_new_payloads__release_to_db_and_inclusion_in_global_tag_2019.pdf)
+  * [Hands-on Session](https://indico.cern.ch/event/828624/contributions/3468661/attachments/1863657/3063693/talk4_-_hands_on_tutorial_2019.pdf)
 
 ### Basic Example of Condition Upload
 Get the latest uploader script (although this should be included in CMSSW somewhere, which is preferable over the TWiki source...)
