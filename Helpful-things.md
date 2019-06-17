@@ -91,3 +91,8 @@ Global: root://cmsxrootd.fnal.gov//
 #### Get a new Grid Cert:
 
 https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookStartingGrid#BasicGrid
+
+
+#### 2019 AlCaDB tutorial
+
+https://indico.cern.ch/event/828624/
