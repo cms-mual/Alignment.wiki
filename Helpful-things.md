@@ -17,6 +17,19 @@ After running ~/PlottingTools/RunPlotting.sh, the comparison plots get uploaded 
 
 ```http://cms-mual.web.cern.ch/cms-mual/tmp/<xml_name>```
 
+#### Making a Filelist
+Example:
+```eos find /store/data/Run2018A/SingleMuon/ALCARECO/MuAlCalIsolatedMu-PromptReco-v1/ | grep root > SingleMuon_2018ABC-master-filelist.list```
+
+After doing this, you should remove all the prefix "/eos/cms" inside the .list in VIM like so:
+
+```:%s/\/eos\/cms//g```
+
+Then use Create_InputList.py (along with a JSON file if you are making a list from data) to turn the .list into a python filelist;
+
+```python Create_InputList.py```
+
+
 #### BrilCalc
 ```
  brilcalc lumi -i  Cert_314472-316271_13TeV_PromptReco_Collisions18_JSON_v2.txt -u /fb
