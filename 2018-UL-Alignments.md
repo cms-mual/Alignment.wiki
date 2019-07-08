@@ -31,5 +31,8 @@ CMSSW: 10_6_X
 
 Globaltag: 106X_dataRun2_v17
 
-Tracker: 
+Tracker: /afs/cern.ch/cms/CAF/CMSALCA/ALCA_TRACKERALIGN/MP/MPproduction/mp3126/jobData/jobm1/alignments_MP.db 
 
+Pixel: 
+
+ To be used together with pixel templates: SiPixelTemplateDBObject_38T_v15_offline
