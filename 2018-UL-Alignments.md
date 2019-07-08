@@ -36,3 +36,17 @@ Tracker: /afs/cern.ch/cms/CAF/CMSALCA/ALCA_TRACKERALIGN/MP/MPproduction/mp3126/j
 Pixel: 
 
  To be used together with pixel templates: SiPixelTemplateDBObject_38T_v15_offline
+
+
+datasets:
+
+/SingleMuon/Run2018A-MuAlCalIsolatedMu-06Jun2018-v1/ALCARECO
+/SingleMuon/Run2018A-MuAlCalIsolatedMu-17Sep2018-v2/ALCARECO
+
+
+/SingleMuon/Run2018B-MuAlCalIsolatedMu-17Sep2018-v1/ALCARECO
+
+
+/SingleMuon/Run2018C-MuAlCalIsolatedMu-17Sep2018-v1/ALCARECO
+
+/SingleMuon/Run2018D-MuAlCalIsolatedMu-PromptReco-v2/ALCARECO
