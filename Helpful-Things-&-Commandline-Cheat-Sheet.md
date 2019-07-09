@@ -60,6 +60,8 @@ Calculate file percentage at T2_CH_CERN:
 divide 1 by 2
 
 ## Condition Uploading and AlCa/DB Contact Information:
+
+  *  [Web CondDB browser](https://cms-conddb.cern.ch/cmsDbBrowser/index/Prod)
 Tutorial for AlCaDB contacts (Indico - all talks) [https://indico.cern.ch/event/828624/](https://indico.cern.ch/event/828624/)
   *  [Tags and Global Tags in CondDB](https://indico.cern.ch/event/828624/contributions/3468467/attachments/1863420/3063730/talk1_-_AlCa_DB_tutorial_introduction_2019.pdf)
   * [Conditions Navigation](https://indico.cern.ch/event/828624/contributions/3468479/attachments/1863653/3063714/talk2_-_condition_navigation_2019.pdf)
@@ -131,4 +133,3 @@ https://indico.cern.ch/event/828624/
 |export PATH=$HOME/.local/bin:/afs/cern.ch/cms/lumi/brilconda-X.Y.Z/bin:$PATH| source brilcalc| |
 | eos quota \| grep "alca_muonalign" -A 5 | Check eos quota for alca muonalignment space | |
 |conddb copy  inputtag.db [nameyou want/not same as tag] --destdb <arb_name>.db --from 304911 --to 304912 | copy db from conddb | conddb copy tag CSCAlignmentErrorExtended_2017B --destdb CSCAlignmentErrorExtended_2017B_validation_21July2017.db |
-
