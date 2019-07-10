@@ -40,9 +40,9 @@ Pixel:
 
 datasets:
 
-/SingleMuon/Run2018A-MuAlCalIsolatedMu-06Jun2018-v1/ALCARECO
-/SingleMuon/Run2018A-MuAlCalIsolatedMu-17Sep2018-v2/ALCARECO
+/SingleMuon/Run2018A-MuAlCalIsolatedMu-06Jun2018-v1/ALCARECO (315257-316505)
 
+/SingleMuon/Run2018A-MuAlCalIsolatedMu-17Sep2018-v2/ALCARECO (315257-316995)
 
 /SingleMuon/Run2018B-MuAlCalIsolatedMu-17Sep2018-v1/ALCARECO
 
