@@ -49,9 +49,16 @@ pip show brilws
 be sure to voms-proxy-init -voms cms !!!
 
 Query for a dataset:
-```dasgoclient -query="dataset=/SingleMuon/Run2018A-ZMu-17Sep2018-v2/RAW-RECO"```
+
+```
+dasgoclient -query="dataset=/SingleMuon/Run2018A-ZMu-17Sep2018-v2/RAW-RECO"
+```
+
 Query for runs from that dataset:
-```dasgoclient -query="run dataset=/SingleMuon/Run2018A-ZMu-17Sep2018-v2/RAW-RECO"```
+
+```
+dasgoclient -query="run dataset=/SingleMuon/Run2018A-ZMu-17Sep2018-v2/RAW-RECO"
+```
 
 Calculate file percentage at T2_CH_CERN:
 
