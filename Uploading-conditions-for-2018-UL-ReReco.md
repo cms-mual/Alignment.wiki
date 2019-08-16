@@ -170,11 +170,11 @@ GlobalAlignment_2017_UL_v1
 
 ### New tags
 
-GPR_Aug03_2019_SW1060_GT106X_dataRun2_newTkAl_v18_IOV1_dL_iter2.db
+GPR_Aug03_2019_SW1060_GT106X_dataRun2_newTkAl_v18_IOV1_dL_iter2.db: d912ca8411848520757b6864cf1e6542037cd58b
 
-GPR_Aug03_2019_SW1060_GT106X_dataRun2_newTkAl_v18_IOV2_dL_iter1.db
+GPR_Aug03_2019_SW1060_GT106X_dataRun2_newTkAl_v18_IOV2_dL_iter1.db: 59a3e7ce9caebcbd3cbfa7bccd639267df1a017e
 
-GPR_Aug03_2019_SW1060_GT106X_dataRun2_newTkAl_v18_IOV3_dL_iter1.db
+GPR_Aug03_2019_SW1060_GT106X_dataRun2_newTkAl_v18_IOV3_dL_iter1.db: 15c2fbdd7a3299b19f5eaaeedc80f89b85cad463
 
 ### Copy DB
 
