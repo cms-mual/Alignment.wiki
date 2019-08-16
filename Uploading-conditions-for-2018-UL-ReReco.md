@@ -160,7 +160,7 @@ Range               pro::CSCAlignment_2017_UL_v1 Payload      pro::CSCAlignment_
 
 ### CondDB url
 
-https://cms-conddb.cern.ch/cmsDbBrowser/list/Prod/tags/CSCAlignment_2018_UL_v1
+https://cms-conddb.cern.ch/cmsDbBrowser/list/Prod/tags/CSCAlignment_2018_UL_v2
 
 ## GPR
 
