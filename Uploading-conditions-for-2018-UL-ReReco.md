@@ -67,7 +67,7 @@ conddb_import -c sqlite:data_DT_short.db -f sqlite:data_DT-1100-111111_2018UL_IO
 
 conddb_import -c sqlite:data_DT_short.db -f sqlite:data_DT-1100-111111_2018UL_IOV2_CMSSW106_JSON-320377-322603_dataRun2_MuAl_v1_01.db -i DTAlignmentRcd -t DTAlignmentRcd -b 320377 -e 322602
 
-conddb_import -c sqlite:data_DT_short.db -f sqlite:data_DT-1100-111111_2018UL_IOV2_CMSSW106_JSON-320377-322603_dataRun2_MuAl_v1_01.db -i DTAlignmentRcd -t DTAlignmentRcd -b 322603
+conddb_import -c sqlite:data_DT_short.db -f sqlite:data_DT-1100-111111_2018UL_IOV3_CMSSW106_JSON-322603-325172_dataRun2_MuAl_v1_01.db -i DTAlignmentRcd -t DTAlignmentRcd -b 322603
 
 ### data_DT_short.txt 
 
