@@ -1,15 +1,150 @@
+# Related talks
 
+### Tracker 2018 UL sign-off
+
+https://indico.cern.ch/event/837619/#10-ul-2018-tracker-alignment-s
+
+### GPR 2018 UL sign-off
+
+https://indico.cern.ch/event/839963/#33-global-position-record-for
+
+### Muon 2018 UL status
+
+https://indico.cern.ch/event/839963/#34-2018-muon-alignment-report
+
+# 2018 UL IOVs
 IOV1: 313041 - 320376
 
 IOV2: 320377 - 322602
 
 IOV3: 322603
 
+# Uploading conditions
+## DT
+### Latest tag
+
+DTAlignment_2017_UL_v2
+
+### New tags
+
+data_DT-1100-111111_2018UL_IOV1_CMSSW106_JSON-313041-320377_dataRun2_MuAl_v1_01.db
+
+data_DT-1100-111111_2018UL_IOV2_CMSSW106_JSON-320377-322603_dataRun2_MuAl_v1_01.db
+
+data_DT-1100-111111_2018UL_IOV3_CMSSW106_JSON-322603-325172_dataRun2_MuAl_v1_01.db
+
+### Copy DB
+
+conddb_import -c sqlite_file:data_DT_short.db -f frontier://FrontierProd/CMS_CONDITIONS -i DTAlignment_2017_UL_v2 -t DTAlignmentRcd -b 0 -e 313040
+
+### Print list
+
+conddb --db data_DT_short.db list DTAlignmentRcd
+
+```
+[2019-08-16 21:53:05,748] INFO: Connecting to data_DT_short.db [sqlite:///data_DT_short.db]
+[2019-08-16 21:53:05,819] INFO: Listing with a limit of 500 IOVs, starting from the highest since. If you need to see more, please increase the limit of returned results.
+Since: Run   Insertion Time              Payload                                   Object Type
+-----------  --------------------------  ----------------------------------------  -----------
+1            2019-08-16 19:52:49.034465  c73311ece81a057ac0a2a1454386161493b22120  Alignments
+126000       2019-08-16 19:52:49.040462  c73153c55efbd075487478adef4e4b7b0f9a46c8  Alignments
+157866       2019-08-16 19:52:49.046670  66e71c4cf462348272da41cad7336a931731dc0e  Alignments
+185189       2019-08-16 19:52:49.053311  f5c7f7aa1a88dfc870038b0fe53987c98562fe33  Alignments
+233238       2019-08-16 19:52:49.296274  00589442fc0fba38c9f147c42a36e53df27b8d59  Alignments
+238341       2019-08-16 19:52:49.465366  9cbd0edce1a92f0b7d6fb19a26b659f1bfa80336  Alignments
+250933       2019-08-16 19:52:49.472367  78ec2669108f782c813ff90d2bd6bfc76a6ace79  Alignments
+271952       2019-08-16 19:52:49.479685  e6e7e3db0821d29cb9954034f243b06b90708c1a  Alignments
+293466       2019-08-16 19:52:49.486018  cbbf431b2ad8aab5d570070bd889d9c04fc21311  Alignments
+297049       2019-08-16 19:52:49.493167  a96ff5d1c0695c474424099048dd30253be30877  Alignments
+300817       2019-08-16 19:52:49.499566  113e8bcb0d359ba5714a961909c47c4564d3dd7d  Alignments
+304000       2019-08-16 19:52:49.505828  83998ac5dd182c22e7dde0bc33edbe1357258aeb  Alignments
+307082       2019-08-16 19:52:49.511894  2e8d0cea957f4855541d0209b69404ccf23509a8  Alignments
+```
+
+### Import tags
+
+conddb_import -c sqlite:data_DT_short.db -f sqlite:data_DT-1100-111111_2018UL_IOV1_CMSSW106_JSON-313041-320377_dataRun2_MuAl_v1_01.db -i DTAlignmentRcd -t DTAlignmentRcd -b 313041 -e 320376
+
+conddb_import -c sqlite:data_DT_short.db -f sqlite:data_DT-1100-111111_2018UL_IOV2_CMSSW106_JSON-320377-322603_dataRun2_MuAl_v1_01.db -i DTAlignmentRcd -t DTAlignmentRcd -b 320377 -e 322602
+
+conddb_import -c sqlite:data_DT_short.db -f sqlite:data_DT-1100-111111_2018UL_IOV2_CMSSW106_JSON-320377-322603_dataRun2_MuAl_v1_01.db -i DTAlignmentRcd -t DTAlignmentRcd -b 322603
+
+### data_DT_short.txt 
+
+{"destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS", "destinationTags": { "DTAlignment_2018_UL_v1": {} }, "inputTag": "DTAlignmentRcd", "since": null, "userText": "2018 UL ReReco DTAlignmentRcd" }
+
+### CondDB url
+
+https://cms-conddb.cern.ch/cmsDbBrowser/list/Prod/tags/DTAlignment_2018_UL_v1
+
+## CSC
+### Latest tag
+
+CSCAlignment_v12_offline
+
+### New tags
+
+data_CSC-1100-110001_2018UL_IOV1_CMSSW106_JSON-313041-320377_dataRun2_MuAl_v1_01.db
+
+data_CSC-1100-110001_2018UL_IOV2_CMSSW106_JSON-320377-322603_dataRun2_MuAl_v1_01.db
+
+data_CSC-1100-110001_2018UL_IOV3_CMSSW106_JSON-322603-325172_dataRun2_MuAl_v1_01.db
+
+### Copy DB
+
+conddb_import -c sqlite_file:data_CSC_short.db -f frontier://FrontierProd/CMS_CONDITIONS -i GlobalAlignment_2017_UL_v1 -t CSCAlignmentRcd -b 0 -e 313040
+
+### Print list
+
+conddb --db data_CSC_short.db list CSCAlignmentRcd
+
+```
+[2019-08-16 21:33:55,606] INFO: Connecting to data_CSC_short.db [sqlite:///data_CSC_short.db]
+[2019-08-16 21:33:55,745] INFO: Listing with a limit of 500 IOVs, starting from the highest since. If you need to see more, please increase the limit of returned results.
+Since: Run   Insertion Time              Payload                                   Object Type
+-----------  --------------------------  ----------------------------------------  -----------
+1            2019-08-16 19:33:37.696288  bebab3b872ed1374f553b40874eabeed7083bc68  Alignments
+111462       2019-08-16 19:33:37.697365  f11ab0bbcc7a5a62bd7cedd16abef7237296af5a  Alignments
+125597       2019-08-16 19:33:37.698378  715c012706896ec0f544aa98db2ac01298a998de  Alignments
+125913       2019-08-16 19:33:37.699541  ac4ea80e58fc9916c0ec040021710baec5b6dbee  Alignments
+126000       2019-08-16 19:33:37.700713  29ae6df8edf5529a71539f6fb9bde1737d5e15f0  Alignments
+157866       2019-08-16 19:33:37.701958  1fed0c079b602f496c143f9053938ad34b94aee4  Alignments
+185189       2019-08-16 19:33:37.703048  a4fa987fd3e5fce7709bd57bd25c01969de134f1  Alignments
+233238       2019-08-16 19:33:37.704115  682477060c27c698b3e346e58d18c175afebe073  Alignments
+250933       2019-08-16 19:33:37.705025  68163d6221b5ca1e76ab8aeb0f987c74ddb14373  Alignments
+271952       2019-08-16 19:33:37.706040  7f794ee33f398dc10431fbf459d328cf167c1c13  Alignments
+293466       2019-08-16 19:33:37.706941  a38e5ed21b79a3b50efd7ff735cc054f070e4415  Alignments
+297049       2019-08-16 19:33:37.707992  cf403b0b4391bdc6b4d949c5da740a4631a33cd9  Alignments
+300817       2019-08-16 19:33:37.709174  9c82ef40a18decc7de1300c5340f43c3ec9d9547  Alignments
+304000       2019-08-16 19:33:37.710294  cc19d5f61e7ee5ec19a6f8bc50a3e07abff9269f  Alignments
+307082       2019-08-16 19:33:37.711430  41669f34eb927bf1468e66abc56a850d581d573a  Alignments
+```
 
 
-GPR
+### Import tags
 
-latest tag: GlobalAlignment_2017_UL_v1
+conddb_import -c sqlite:data_CSC_short.db -f sqlite:data_CSC-1100-110001_2018UL_IOV1_CMSSW106_JSON-313041-320377_dataRun2_MuAl_v1_01.db -i CSCAlignmentRcd -t CSCAlignmentRcd -b 313041 -e 320376
+
+conddb_import -c sqlite:data_CSC_short.db -f sqlite:data_CSC-1100-110001_2018UL_IOV2_CMSSW106_JSON-320377-322603_dataRun2_MuAl_v1_01.db -i CSCAlignmentRcd -t CSCAlignmentRcd -b 320377 -e 322602
+
+conddb_import -c sqlite:data_CSC_short.db -f sqlite:data_CSC-1100-110001_2018UL_IOV3_CMSSW106_JSON-322603-325172_dataRun2_MuAl_v1_01.db -i CSCAlignmentRcd -t CSCAlignmentRcd -b 322603
+
+
+### data_CSC_short.txt
+
+{ "destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS", "destinationTags": { "CSCAlignment_2018_UL_v1": {} }, "inputTag": "CSCAlignmentRcd", "since": null, "userText": "2018 UL ReReco CSCAlignmentRcd" }
+
+### CondDB url
+
+https://cms-conddb.cern.ch/cmsDbBrowser/list/Prod/tags/CSCAlignment_2018_UL_v1
+
+## GPR
+
+### Latest tag 
+
+GlobalAlignment_2017_UL_v1
+
+### New tags
 
 GPR_Aug03_2019_SW1060_GT106X_dataRun2_newTkAl_v18_IOV1_dL_iter2.db
 
@@ -17,11 +152,14 @@ GPR_Aug03_2019_SW1060_GT106X_dataRun2_newTkAl_v18_IOV2_dL_iter1.db
 
 GPR_Aug03_2019_SW1060_GT106X_dataRun2_newTkAl_v18_IOV3_dL_iter1.db
 
+### Copy DB
 
 conddb_import -c sqlite_file:data_GPR_short.db -f frontier://FrontierProd/CMS_CONDITIONS -i GlobalAlignment_2017_UL_v1 -t GlobalPositionRcd -b 0 -e 313040
 
-conddb --db data_GPR_short.db list GlobalPositionRcd
+### Print DB
 
+conddb --db data_GPR_short.db list GlobalPositionRcd
+```
 [2019-08-16 21:09:27,781] INFO: Connecting to data_GPR_short.db [sqlite:///data_GPR_short.db]
 [2019-08-16 21:09:27,848] INFO: Listing with a limit of 500 IOVs, starting from the highest since. If you need to see more, please increase the limit of returned results.
 Since: Run   Insertion Time              Payload                                   Object Type
@@ -41,6 +179,9 @@ Since: Run   Insertion Time              Payload                                
 300817       2019-08-16 19:09:21.080527  9c82ef40a18decc7de1300c5340f43c3ec9d9547  Alignments
 304000       2019-08-16 19:09:21.081569  cc19d5f61e7ee5ec19a6f8bc50a3e07abff9269f  Alignments
 307082       2019-08-16 19:09:21.082595  41669f34eb927bf1468e66abc56a850d581d573a  Alignments
+```
+
+### Import tags
 
 conddb_import -c sqlite:data_GPR_short.db -f sqlite:GPR_Aug03_2019_SW1060_GT106X_dataRun2_newTkAl_v18_IOV1_dL_iter2.db -i IdealGeometry -t GlobalPositionRcd -b 313041  -e 320376
 
@@ -48,5 +189,9 @@ conddb_import -c sqlite:data_GPR_short.db -f sqlite:GPR_Aug03_2019_SW1060_GT106X
 
 conddb_import -c sqlite:data_GPR_short.db -f sqlite:GPR_Aug03_2019_SW1060_GT106X_dataRun2_newTkAl_v18_IOV3_dL_iter1.db -i IdealGeometry -t GlobalPositionRcd -b 322603  
 
+### data_GPR_short.txt
+{ "destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS", "destinationTags": { "GlobalAlignment_2018_UL_v1": {} }, "inputTag": "GlobalPositionRcd", "since": null, "userText": "2018 UL ReReco GlobalPositionRcd" }
+
+### CondDB url
 https://cms-conddb.cern.ch/cmsDbBrowser/list/Prod/tags/GlobalAlignment_2018_UL_v1
 
