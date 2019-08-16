@@ -93,7 +93,7 @@ https://cms-conddb.cern.ch/cmsDbBrowser/list/Prod/tags/DTAlignment_2018_UL_v1
 ## CSC
 ### Latest tag
 
-CSCAlignment_v12_offline
+CSCAlignment_2017_UL_v1
 
 ### New tags
 
@@ -105,34 +105,29 @@ data_CSC-1100-110001_2018UL_IOV3_CMSSW106_JSON-322603-325172_dataRun2_MuAl_v1_01
 
 ### Copy DB
 
-conddb_import -c sqlite_file:data_CSC_short.db -f frontier://FrontierProd/CMS_CONDITIONS -i GlobalAlignment_2017_UL_v1 -t CSCAlignmentRcd -b 0 -e 313040
+conddb_import -c sqlite_file:data_CSC_short.db -f frontier://FrontierProd/CMS_CONDITIONS -i CSCAlignment_2017_UL_v1 -t CSCAlignmentRcd -b 0 -e 313040
 
 ### Print list
 
 conddb --db data_CSC_short.db list CSCAlignmentRcd
 
 ```
-[2019-08-16 21:33:55,606] INFO: Connecting to data_CSC_short.db [sqlite:///data_CSC_short.db]
-[2019-08-16 21:33:55,745] INFO: Listing with a limit of 500 IOVs, starting from the highest since. If you need to see more, please increase the limit of returned results.
+[2019-08-16 22:37:56,633] INFO: Connecting to data_CSC_short.db [sqlite:///data_CSC_short.db]
+[2019-08-16 22:37:56,702] INFO: Listing with a limit of 500 IOVs, starting from the highest since. If you need to see more, please increase the limit of returned results.
 Since: Run   Insertion Time              Payload                                   Object Type
 -----------  --------------------------  ----------------------------------------  -----------
-1            2019-08-16 19:33:37.696288  bebab3b872ed1374f553b40874eabeed7083bc68  Alignments
-111462       2019-08-16 19:33:37.697365  f11ab0bbcc7a5a62bd7cedd16abef7237296af5a  Alignments
-125597       2019-08-16 19:33:37.698378  715c012706896ec0f544aa98db2ac01298a998de  Alignments
-125913       2019-08-16 19:33:37.699541  ac4ea80e58fc9916c0ec040021710baec5b6dbee  Alignments
-126000       2019-08-16 19:33:37.700713  29ae6df8edf5529a71539f6fb9bde1737d5e15f0  Alignments
-157866       2019-08-16 19:33:37.701958  1fed0c079b602f496c143f9053938ad34b94aee4  Alignments
-185189       2019-08-16 19:33:37.703048  a4fa987fd3e5fce7709bd57bd25c01969de134f1  Alignments
-233238       2019-08-16 19:33:37.704115  682477060c27c698b3e346e58d18c175afebe073  Alignments
-250933       2019-08-16 19:33:37.705025  68163d6221b5ca1e76ab8aeb0f987c74ddb14373  Alignments
-271952       2019-08-16 19:33:37.706040  7f794ee33f398dc10431fbf459d328cf167c1c13  Alignments
-293466       2019-08-16 19:33:37.706941  a38e5ed21b79a3b50efd7ff735cc054f070e4415  Alignments
-297049       2019-08-16 19:33:37.707992  cf403b0b4391bdc6b4d949c5da740a4631a33cd9  Alignments
-300817       2019-08-16 19:33:37.709174  9c82ef40a18decc7de1300c5340f43c3ec9d9547  Alignments
-304000       2019-08-16 19:33:37.710294  cc19d5f61e7ee5ec19a6f8bc50a3e07abff9269f  Alignments
-307082       2019-08-16 19:33:37.711430  41669f34eb927bf1468e66abc56a850d581d573a  Alignments
+1            2019-08-16 20:37:48.584968  026fe1ec9ee55023890fda434bae581302838833  Alignments
+126000       2019-08-16 20:37:48.590968  bbb4c95ed02de6c5531fbdd4a569ef4613f056bf  Alignments
+157866       2019-08-16 20:37:48.597784  e95d92cd4c845ea008b1be75faeae5018ad91ebc  Alignments
+185189       2019-08-16 20:37:48.603826  5c65c6dcfc597cc4a7af16c3db3efa958c0b3087  Alignments
+250933       2019-08-16 20:37:48.610588  d41465cae4d75b4054822a21df6af8a330091a1a  Alignments
+271952       2019-08-16 20:37:48.616881  8c6841aaf4fb53cfcf3aec57aa630a19eccc6013  Alignments
+293466       2019-08-16 20:37:48.627140  0ab8834ad8d67a4bf73311be521ccee6cb6b71d7  Alignments
+297049       2019-08-16 20:37:48.634130  ca997811445961ddb4c964a02ca22ed4a44117ec  Alignments
+300817       2019-08-16 20:37:48.641022  a01c9d976ab4ca5e36f8757eea4412cfecc07390  Alignments
+304000       2019-08-16 20:37:48.647606  c0aa126feff8ccd07491faa6b2ca03954b664a57  Alignments
+307082       2019-08-16 20:37:48.654643  684e4a7182abeebfe6b9dddd5ce41ac54e2059f2  Alignments
 ```
-
 
 ### Import tags
 
@@ -145,7 +140,7 @@ conddb_import -c sqlite:data_CSC_short.db -f sqlite:data_CSC-1100-110001_2018UL_
 
 ### data_CSC_short.txt
 
-{ "destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS", "destinationTags": { "CSCAlignment_2018_UL_v1": {} }, "inputTag": "CSCAlignmentRcd", "since": null, "userText": "2018 UL ReReco CSCAlignmentRcd" }
+{ "destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS", "destinationTags": { "CSCAlignment_2018_UL_v2": {} }, "inputTag": "CSCAlignmentRcd", "since": null, "userText": "2018 UL ReReco CSCAlignmentRcd" }
 
 ### Check uploading
 
