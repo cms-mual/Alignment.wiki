@@ -73,6 +73,19 @@ conddb_import -c sqlite:data_DT_short.db -f sqlite:data_DT-1100-111111_2018UL_IO
 
 {"destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS", "destinationTags": { "DTAlignment_2018_UL_v1": {} }, "inputTag": "DTAlignmentRcd", "since": null, "userText": "2018 UL ReReco DTAlignmentRcd" }
 
+### Check uploading
+conddb diff DTAlignment_2017_UL_v2 DTAlignment_2018_UL_v1
+```
+[2019-08-16 22:26:23,156] INFO: Connecting to pro [frontier://PromptProd/CMS_CONDITIONS]
+Range               pro::DTAlignment_2017_UL_v2 Payload       pro::DTAlignment_2018_UL_v1 Payload
+------------------  ----------------------------------------  ----------------------------------------
+[1, 313041)         =                                         =
+[313041, 316505)    85ca6e7bd4d895b40f146011df2c76ed35c8dccc  97b210a7e66b734eb8a738bc7ecb3b3dfc680980
+[316505, 318228)    38df9780d166b249758d51e8c71054f4625a69ef  97b210a7e66b734eb8a738bc7ecb3b3dfc680980
+[318228, 320377)    da1099a877102e51631bc00f7ea17ecb4d57efcc  97b210a7e66b734eb8a738bc7ecb3b3dfc680980
+[320377, 322603)    da1099a877102e51631bc00f7ea17ecb4d57efcc  4ace088d2fcbeb8f0e648daa57d4dedb4f01c0c8
+[322603, Infinity)  da1099a877102e51631bc00f7ea17ecb4d57efcc  a47d040149aad5bf8ce1efcfbe1429b253bf64ee
+```
 ### CondDB url
 
 https://cms-conddb.cern.ch/cmsDbBrowser/list/Prod/tags/DTAlignment_2018_UL_v1
@@ -134,6 +147,10 @@ conddb_import -c sqlite:data_CSC_short.db -f sqlite:data_CSC-1100-110001_2018UL_
 
 { "destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS", "destinationTags": { "CSCAlignment_2018_UL_v1": {} }, "inputTag": "CSCAlignmentRcd", "since": null, "userText": "2018 UL ReReco CSCAlignmentRcd" }
 
+### Check uploading
+
+
+
 ### CondDB url
 
 https://cms-conddb.cern.ch/cmsDbBrowser/list/Prod/tags/CSCAlignment_2018_UL_v1
@@ -191,6 +208,22 @@ conddb_import -c sqlite:data_GPR_short.db -f sqlite:GPR_Aug03_2019_SW1060_GT106X
 
 ### data_GPR_short.txt
 { "destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS", "destinationTags": { "GlobalAlignment_2018_UL_v1": {} }, "inputTag": "GlobalPositionRcd", "since": null, "userText": "2018 UL ReReco GlobalPositionRcd" }
+
+### Check uploading
+
+conddb diff GlobalAlignment_2017_UL_v1 GlobalAlignment_2018_UL_v1
+
+```
+[2019-08-16 22:29:15,500] INFO: Connecting to pro [frontier://PromptProd/CMS_CONDITIONS]
+Range               pro::GlobalAlignment_2017_UL_v1 Payload   pro::GlobalAlignment_2018_UL_v1 Payload
+------------------  ----------------------------------------  ----------------------------------------
+[1, 313041)         =                                         =
+[313041, 316505)    fff98d5a97b8d878768307bd09cdcf240032db2e  d912ca8411848520757b6864cf1e6542037cd58b
+[316505, 318228)    bef45457fb880d74615ec85c01329311638923ae  d912ca8411848520757b6864cf1e6542037cd58b
+[318228, 320377)    838199b3db3098213f4648a9a59144af8db631eb  d912ca8411848520757b6864cf1e6542037cd58b
+[320377, 322603)    838199b3db3098213f4648a9a59144af8db631eb  59a3e7ce9caebcbd3cbfa7bccd639267df1a017e
+[322603, Infinity)  838199b3db3098213f4648a9a59144af8db631eb  15c2fbdd7a3299b19f5eaaeedc80f89b85cad463
+```
 
 ### CondDB url
 https://cms-conddb.cern.ch/cmsDbBrowser/list/Prod/tags/GlobalAlignment_2018_UL_v1
