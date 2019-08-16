@@ -12,6 +12,10 @@ https://indico.cern.ch/event/839963/#33-global-position-record-for
 
 https://indico.cern.ch/event/839963/#34-2018-muon-alignment-report
 
+### Muon 2018 UL sign-off
+
+https://indico.cern.ch/event/840920/#34-ul-2018-sign-off-for-muon-a
+
 # 2018 UL IOVs
 IOV1: 313041 - 320376
 
