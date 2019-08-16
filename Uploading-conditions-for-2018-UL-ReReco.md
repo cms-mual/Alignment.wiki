@@ -147,10 +147,9 @@ conddb_import -c sqlite:data_CSC_short.db -f sqlite:data_CSC-1100-110001_2018UL_
 { "destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS", "destinationTags": { "CSCAlignment_2018_UL_v2": {} }, "inputTag": "CSCAlignmentRcd", "since": null, "userText": "2018 UL ReReco CSCAlignmentRcd" }
 
 ### Check uploading
-
 conddb diff CSCAlignment_2017_UL_v1 CSCAlignment_2018_UL_v2
-
-```[2019-08-16 22:44:53,110] INFO: Connecting to pro [frontier://PromptProd/CMS_CONDITIONS]
+```
+[2019-08-16 22:44:53,110] INFO: Connecting to pro [frontier://PromptProd/CMS_CONDITIONS]
 Range               pro::CSCAlignment_2017_UL_v1 Payload      pro::CSCAlignment_2018_UL_v2 Payload
 ------------------  ----------------------------------------  ----------------------------------------
 [1, 313041)         =                                         =
@@ -221,9 +220,7 @@ conddb_import -c sqlite:data_GPR_short.db -f sqlite:GPR_Aug03_2019_SW1060_GT106X
 { "destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS", "destinationTags": { "GlobalAlignment_2018_UL_v1": {} }, "inputTag": "GlobalPositionRcd", "since": null, "userText": "2018 UL ReReco GlobalPositionRcd" }
 
 ### Check uploading
-
 conddb diff GlobalAlignment_2017_UL_v1 GlobalAlignment_2018_UL_v1
-
 ```
 [2019-08-16 22:29:15,500] INFO: Connecting to pro [frontier://PromptProd/CMS_CONDITIONS]
 Range               pro::GlobalAlignment_2017_UL_v1 Payload   pro::GlobalAlignment_2018_UL_v1 Payload
