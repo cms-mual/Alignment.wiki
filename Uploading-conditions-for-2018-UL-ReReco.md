@@ -144,6 +144,18 @@ conddb_import -c sqlite:data_CSC_short.db -f sqlite:data_CSC-1100-110001_2018UL_
 
 ### Check uploading
 
+conddb diff CSCAlignment_2017_UL_v1 CSCAlignment_2018_UL_v2
+
+```[2019-08-16 22:44:53,110] INFO: Connecting to pro [frontier://PromptProd/CMS_CONDITIONS]
+Range               pro::CSCAlignment_2017_UL_v1 Payload      pro::CSCAlignment_2018_UL_v2 Payload
+------------------  ----------------------------------------  ----------------------------------------
+[1, 313041)         =                                         =
+[313041, 316505)    25c002b179e37876ee27f49e35b119ff92105bc6  be1743fc3978eb3ece71781130c6473b25a207e0
+[316505, 318228)    1a0fa56feced18db97bce14970fd5c959a19f350  be1743fc3978eb3ece71781130c6473b25a207e0
+[318228, 320377)    8c94a8981f499e0e56cd2ece50fdfb1da7527bd3  be1743fc3978eb3ece71781130c6473b25a207e0
+[320377, 322603)    8c94a8981f499e0e56cd2ece50fdfb1da7527bd3  e099f2e961641b0feac6058995ac25991905ed44
+[322603, Infinity)  8c94a8981f499e0e56cd2ece50fdfb1da7527bd3  682f670532ddead56a55e157ac57fa5177ae2e7e
+```
 
 
 ### CondDB url
