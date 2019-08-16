@@ -47,3 +47,6 @@ conddb_import -c sqlite:data_GPR_short.db -f sqlite:GPR_Aug03_2019_SW1060_GT106X
 conddb_import -c sqlite:data_GPR_short.db -f sqlite:GPR_Aug03_2019_SW1060_GT106X_dataRun2_newTkAl_v18_IOV2_dL_iter1.db -i IdealGeometry -t GlobalPositionRcd -b 320377  -e 322602
 
 conddb_import -c sqlite:data_GPR_short.db -f sqlite:GPR_Aug03_2019_SW1060_GT106X_dataRun2_newTkAl_v18_IOV3_dL_iter1.db -i IdealGeometry -t GlobalPositionRcd -b 322603  
+
+https://cms-conddb.cern.ch/cmsDbBrowser/list/Prod/tags/GlobalAlignment_2018_UL_v1
+
