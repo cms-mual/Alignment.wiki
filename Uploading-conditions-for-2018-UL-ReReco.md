@@ -119,21 +119,22 @@ conddb_import -c sqlite_file:data_CSC_short.db -f frontier://FrontierProd/CMS_CO
 conddb --db data_CSC_short.db list CSCAlignmentRcd
 
 ```
-[2019-08-16 22:37:56,633] INFO: Connecting to data_CSC_short.db [sqlite:///data_CSC_short.db]
-[2019-08-16 22:37:56,702] INFO: Listing with a limit of 500 IOVs, starting from the highest since. If you need to see more, please increase the limit of returned results.
+[2019-08-19 20:44:10,961] INFO: Connecting to data_CSC_short.db [sqlite:///data_CSC_short.db]
+[2019-08-19 20:44:10,998] INFO: Listing with a limit of 500 IOVs, starting from the highest since. If you need to see more, please increase the limit of returned results.
 Since: Run   Insertion Time              Payload                                   Object Type
 -----------  --------------------------  ----------------------------------------  -----------
-1            2019-08-16 20:37:48.584968  026fe1ec9ee55023890fda434bae581302838833  Alignments
-126000       2019-08-16 20:37:48.590968  bbb4c95ed02de6c5531fbdd4a569ef4613f056bf  Alignments
-157866       2019-08-16 20:37:48.597784  e95d92cd4c845ea008b1be75faeae5018ad91ebc  Alignments
-185189       2019-08-16 20:37:48.603826  5c65c6dcfc597cc4a7af16c3db3efa958c0b3087  Alignments
-250933       2019-08-16 20:37:48.610588  d41465cae4d75b4054822a21df6af8a330091a1a  Alignments
-271952       2019-08-16 20:37:48.616881  8c6841aaf4fb53cfcf3aec57aa630a19eccc6013  Alignments
-293466       2019-08-16 20:37:48.627140  0ab8834ad8d67a4bf73311be521ccee6cb6b71d7  Alignments
-297049       2019-08-16 20:37:48.634130  ca997811445961ddb4c964a02ca22ed4a44117ec  Alignments
-300817       2019-08-16 20:37:48.641022  a01c9d976ab4ca5e36f8757eea4412cfecc07390  Alignments
-304000       2019-08-16 20:37:48.647606  c0aa126feff8ccd07491faa6b2ca03954b664a57  Alignments
-307082       2019-08-16 20:37:48.654643  684e4a7182abeebfe6b9dddd5ce41ac54e2059f2  Alignments
+1            2019-08-19 18:44:10.372582  026fe1ec9ee55023890fda434bae581302838833  Alignments
+126000       2019-08-19 18:44:10.377998  bbb4c95ed02de6c5531fbdd4a569ef4613f056bf  Alignments
+157866       2019-08-19 18:44:10.384863  e95d92cd4c845ea008b1be75faeae5018ad91ebc  Alignments
+185189       2019-08-19 18:44:10.391506  5c65c6dcfc597cc4a7af16c3db3efa958c0b3087  Alignments
+250933       2019-08-19 18:44:10.397946  d41465cae4d75b4054822a21df6af8a330091a1a  Alignments
+271952       2019-08-19 18:44:10.404398  8c6841aaf4fb53cfcf3aec57aa630a19eccc6013  Alignments
+293466       2019-08-19 18:44:10.411548  0ab8834ad8d67a4bf73311be521ccee6cb6b71d7  Alignments
+297049       2019-08-19 18:44:10.418781  ca997811445961ddb4c964a02ca22ed4a44117ec  Alignments
+300817       2019-08-19 18:44:10.426098  a01c9d976ab4ca5e36f8757eea4412cfecc07390  Alignments
+304000       2019-08-19 18:44:10.433844  c0aa126feff8ccd07491faa6b2ca03954b664a57  Alignments
+307082       2019-08-19 18:44:10.441756  684e4a7182abeebfe6b9dddd5ce41ac54e2059f2  Alignments
+313041       2019-08-19 18:44:10.449111  25c002b179e37876ee27f49e35b119ff92105bc6  Alignments
 ```
 
 ### Import tags
