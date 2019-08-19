@@ -16,12 +16,14 @@ https://indico.cern.ch/event/839963/#34-2018-muon-alignment-report
 
 https://indico.cern.ch/event/840920/#34-ul-2018-sign-off-for-muon-a
 
-# 2018 UL IOVs
-IOV1: 313041 - 320376
+# 2018 UL IOVs: Recommendation: use 314472 as the start of the IOV (first collision run of 2018 [1]) 
+IOV1: 314472 - 320376
 
 IOV2: 320377 - 322602
 
 IOV3: 322603 +
+
+[1] https://twiki.cern.ch/twiki/bin/viewauth/CMS/PdmV2018Analysis#DATA
 
 # Uploading conditions
 ## DT
@@ -39,7 +41,7 @@ data_DT-1100-111111_2018UL_IOV3_CMSSW106_JSON-322603-325172_dataRun2_MuAl_v1_01.
 
 ### Copy DB
 
-conddb_import -c sqlite_file:data_DT_short.db -f frontier://FrontierProd/CMS_CONDITIONS -i DTAlignment_2017_UL_v2 -t DTAlignmentRcd -b 0 -e 313040
+conddb_import -c sqlite_file:data_DT_short.db -f frontier://FrontierProd/CMS_CONDITIONS -i DTAlignment_2017_UL_v2 -t DTAlignmentRcd -b 0 -e 314471
 
 ### Print list
 
@@ -67,7 +69,7 @@ Since: Run   Insertion Time              Payload                                
 
 ### Import tags
 
-conddb_import -c sqlite:data_DT_short.db -f sqlite:data_DT-1100-111111_2018UL_IOV1_CMSSW106_JSON-313041-320377_dataRun2_MuAl_v1_01.db -i DTAlignmentRcd -t DTAlignmentRcd -b 313041 -e 320376
+conddb_import -c sqlite:data_DT_short.db -f sqlite:data_DT-1100-111111_2018UL_IOV1_CMSSW106_JSON-313041-320377_dataRun2_MuAl_v1_01.db -i DTAlignmentRcd -t DTAlignmentRcd -b 314472 -e 320376
 
 conddb_import -c sqlite:data_DT_short.db -f sqlite:data_DT-1100-111111_2018UL_IOV2_CMSSW106_JSON-320377-322603_dataRun2_MuAl_v1_01.db -i DTAlignmentRcd -t DTAlignmentRcd -b 320377 -e 322602
 
