@@ -77,7 +77,7 @@ conddb_import -c sqlite:data_DT_short.db -f sqlite:data_DT-1100-111111_2018UL_IO
 
 ### data_DT_short.txt 
 
-{"destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS", "destinationTags": { "DTAlignment_2018_UL_v1": {} }, "inputTag": "DTAlignmentRcd", "since": null, "userText": "2018 UL ReReco DTAlignmentRcd" }
+{"destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS", "destinationTags": { "DTAlignment_2018_UL_v2": {} }, "inputTag": "DTAlignmentRcd", "since": null, "userText": "2018 UL ReReco DTAlignmentRcd" }
 
 ### Check uploading
 conddb diff DTAlignment_2017_UL_v2 DTAlignment_2018_UL_v1
@@ -94,7 +94,7 @@ Range               pro::DTAlignment_2017_UL_v2 Payload       pro::DTAlignment_2
 ```
 ### CondDB url
 
-https://cms-conddb.cern.ch/cmsDbBrowser/list/Prod/tags/DTAlignment_2018_UL_v1
+https://cms-conddb.cern.ch/cmsDbBrowser/list/Prod/tags/DTAlignment_2018_UL_v2
 
 ## CSC
 ### Latest tag
@@ -111,7 +111,7 @@ data_CSC-1100-110001_2018UL_IOV3_CMSSW106_JSON-322603-325172_dataRun2_MuAl_v1_01
 
 ### Copy DB
 
-conddb_import -c sqlite_file:data_CSC_short.db -f frontier://FrontierProd/CMS_CONDITIONS -i CSCAlignment_2017_UL_v1 -t CSCAlignmentRcd -b 0 -e 313040
+conddb_import -c sqlite_file:data_CSC_short.db -f frontier://FrontierProd/CMS_CONDITIONS -i CSCAlignment_2017_UL_v1 -t CSCAlignmentRcd -b 0 -e 314471
 
 ### Print list
 
@@ -137,7 +137,7 @@ Since: Run   Insertion Time              Payload                                
 
 ### Import tags
 
-conddb_import -c sqlite:data_CSC_short.db -f sqlite:data_CSC-1100-110001_2018UL_IOV1_CMSSW106_JSON-313041-320377_dataRun2_MuAl_v1_01.db -i CSCAlignmentRcd -t CSCAlignmentRcd -b 313041 -e 320376
+conddb_import -c sqlite:data_CSC_short.db -f sqlite:data_CSC-1100-110001_2018UL_IOV1_CMSSW106_JSON-313041-320377_dataRun2_MuAl_v1_01.db -i CSCAlignmentRcd -t CSCAlignmentRcd -b 314472 -e 320376
 
 conddb_import -c sqlite:data_CSC_short.db -f sqlite:data_CSC-1100-110001_2018UL_IOV2_CMSSW106_JSON-320377-322603_dataRun2_MuAl_v1_01.db -i CSCAlignmentRcd -t CSCAlignmentRcd -b 320377 -e 322602
 
@@ -146,7 +146,7 @@ conddb_import -c sqlite:data_CSC_short.db -f sqlite:data_CSC-1100-110001_2018UL_
 
 ### data_CSC_short.txt
 
-{ "destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS", "destinationTags": { "CSCAlignment_2018_UL_v2": {} }, "inputTag": "CSCAlignmentRcd", "since": null, "userText": "2018 UL ReReco CSCAlignmentRcd" }
+{ "destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS", "destinationTags": { "CSCAlignment_2018_UL_v3": {} }, "inputTag": "CSCAlignmentRcd", "since": null, "userText": "2018 UL ReReco CSCAlignmentRcd" }
 
 ### Check uploading
 conddb diff CSCAlignment_2017_UL_v1 CSCAlignment_2018_UL_v2
@@ -165,7 +165,7 @@ Range               pro::CSCAlignment_2017_UL_v1 Payload      pro::CSCAlignment_
 
 ### CondDB url
 
-https://cms-conddb.cern.ch/cmsDbBrowser/list/Prod/tags/CSCAlignment_2018_UL_v2
+https://cms-conddb.cern.ch/cmsDbBrowser/list/Prod/tags/CSCAlignment_2018_UL_v3
 
 ## GPR
 
@@ -183,7 +183,7 @@ GPR_Aug03_2019_SW1060_GT106X_dataRun2_newTkAl_v18_IOV3_dL_iter1.db: 15c2fbdd7a32
 
 ### Copy DB
 
-conddb_import -c sqlite_file:data_GPR_short.db -f frontier://FrontierProd/CMS_CONDITIONS -i GlobalAlignment_2017_UL_v1 -t GlobalPositionRcd -b 0 -e 313040
+conddb_import -c sqlite_file:data_GPR_short.db -f frontier://FrontierProd/CMS_CONDITIONS -i GlobalAlignment_2017_UL_v1 -t IdealGeometry -b 0 -e 314471
 
 ### Print DB
 
@@ -212,14 +212,14 @@ Since: Run   Insertion Time              Payload                                
 
 ### Import tags
 
-conddb_import -c sqlite:data_GPR_short.db -f sqlite:GPR_Aug03_2019_SW1060_GT106X_dataRun2_newTkAl_v18_IOV1_dL_iter2.db -i IdealGeometry -t GlobalPositionRcd -b 313041  -e 320376
+conddb_import -c sqlite:data_GPR_short.db -f sqlite:GPR_Aug03_2019_SW1060_GT106X_dataRun2_newTkAl_v18_IOV1_dL_iter2.db -i IdealGeometry -t GlobalPositionRcd -b 314472 -e 320376
 
 conddb_import -c sqlite:data_GPR_short.db -f sqlite:GPR_Aug03_2019_SW1060_GT106X_dataRun2_newTkAl_v18_IOV2_dL_iter1.db -i IdealGeometry -t GlobalPositionRcd -b 320377  -e 322602
 
 conddb_import -c sqlite:data_GPR_short.db -f sqlite:GPR_Aug03_2019_SW1060_GT106X_dataRun2_newTkAl_v18_IOV3_dL_iter1.db -i IdealGeometry -t GlobalPositionRcd -b 322603  
 
 ### data_GPR_short.txt
-{ "destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS", "destinationTags": { "GlobalAlignment_2018_UL_v1": {} }, "inputTag": "GlobalPositionRcd", "since": null, "userText": "2018 UL ReReco GlobalPositionRcd" }
+{ "destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS", "destinationTags": { "GlobalAlignment_2018_UL_v2": {} }, "inputTag": "GlobalPositionRcd", "since": null, "userText": "2018 UL ReReco GlobalPositionRcd" }
 
 ### Check uploading
 conddb diff GlobalAlignment_2017_UL_v1 GlobalAlignment_2018_UL_v1
@@ -236,5 +236,5 @@ Range               pro::GlobalAlignment_2017_UL_v1 Payload   pro::GlobalAlignme
 ```
 
 ### CondDB url
-https://cms-conddb.cern.ch/cmsDbBrowser/list/Prod/tags/GlobalAlignment_2018_UL_v1
+https://cms-conddb.cern.ch/cmsDbBrowser/list/Prod/tags/GlobalAlignment_2018_UL_v2
 
