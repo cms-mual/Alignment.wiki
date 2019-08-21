@@ -81,13 +81,13 @@ conddb_import -c sqlite:data_DT_short.db -f sqlite:data_DT-1100-111111_2018UL_IO
 {"destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS", "destinationTags": { "DTAlignment_2018_UL_v2": {} }, "inputTag": "DTAlignmentRcd", "since": null, "userText": "2018 UL ReReco DTAlignmentRcd" }
 
 ### Check uploading
-conddb diff DTAlignment_2017_UL_v2 DTAlignment_2018_UL_v1
+conddb diff DTAlignment_2017_UL_v2 DTAlignment_2018_UL_v2
 ```
-[2019-08-16 22:26:23,156] INFO: Connecting to pro [frontier://PromptProd/CMS_CONDITIONS]
-Range               pro::DTAlignment_2017_UL_v2 Payload       pro::DTAlignment_2018_UL_v1 Payload
+[2019-08-21 22:50:32,603] INFO: Connecting to pro [frontier://PromptProd/CMS_CONDITIONS]
+Range               pro::DTAlignment_2017_UL_v2 Payload       pro::DTAlignment_2018_UL_v2 Payload
 ------------------  ----------------------------------------  ----------------------------------------
-[1, 313041)         =                                         =
-[313041, 316505)    85ca6e7bd4d895b40f146011df2c76ed35c8dccc  97b210a7e66b734eb8a738bc7ecb3b3dfc680980
+[1, 314472)         =                                         =
+[314472, 316505)    85ca6e7bd4d895b40f146011df2c76ed35c8dccc  97b210a7e66b734eb8a738bc7ecb3b3dfc680980
 [316505, 318228)    38df9780d166b249758d51e8c71054f4625a69ef  97b210a7e66b734eb8a738bc7ecb3b3dfc680980
 [318228, 320377)    da1099a877102e51631bc00f7ea17ecb4d57efcc  97b210a7e66b734eb8a738bc7ecb3b3dfc680980
 [320377, 322603)    da1099a877102e51631bc00f7ea17ecb4d57efcc  4ace088d2fcbeb8f0e648daa57d4dedb4f01c0c8
@@ -151,13 +151,13 @@ conddb_import -c sqlite:data_CSC_short.db -f sqlite:data_CSC-1100-110001_2018UL_
 { "destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS", "destinationTags": { "CSCAlignment_2018_UL_v3": {} }, "inputTag": "CSCAlignmentRcd", "since": null, "userText": "2018 UL ReReco CSCAlignmentRcd" }
 
 ### Check uploading
-conddb diff CSCAlignment_2017_UL_v1 CSCAlignment_2018_UL_v2
+conddb diff CSCAlignment_2017_UL_v1 CSCAlignment_2018_UL_v3
 ```
-[2019-08-16 22:44:53,110] INFO: Connecting to pro [frontier://PromptProd/CMS_CONDITIONS]
-Range               pro::CSCAlignment_2017_UL_v1 Payload      pro::CSCAlignment_2018_UL_v2 Payload
+[2019-08-21 22:49:56,301] INFO: Connecting to pro [frontier://PromptProd/CMS_CONDITIONS]
+Range               pro::CSCAlignment_2017_UL_v1 Payload      pro::CSCAlignment_2018_UL_v3 Payload
 ------------------  ----------------------------------------  ----------------------------------------
-[1, 313041)         =                                         =
-[313041, 316505)    25c002b179e37876ee27f49e35b119ff92105bc6  be1743fc3978eb3ece71781130c6473b25a207e0
+[1, 314472)         =                                         =
+[314472, 316505)    25c002b179e37876ee27f49e35b119ff92105bc6  be1743fc3978eb3ece71781130c6473b25a207e0
 [316505, 318228)    1a0fa56feced18db97bce14970fd5c959a19f350  be1743fc3978eb3ece71781130c6473b25a207e0
 [318228, 320377)    8c94a8981f499e0e56cd2ece50fdfb1da7527bd3  be1743fc3978eb3ece71781130c6473b25a207e0
 [320377, 322603)    8c94a8981f499e0e56cd2ece50fdfb1da7527bd3  e099f2e961641b0feac6058995ac25991905ed44
@@ -225,13 +225,13 @@ conddb_import -c sqlite:data_GPR_short.db -f sqlite:GPR_Aug03_2019_SW1060_GT106X
 { "destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS", "destinationTags": { "GlobalAlignment_2018_UL_v2": {} }, "inputTag": "GlobalPositionRcd", "since": null, "userText": "2018 UL ReReco GlobalPositionRcd" }
 
 ### Check uploading
-conddb diff GlobalAlignment_2017_UL_v1 GlobalAlignment_2018_UL_v1
+conddb diff GlobalAlignment_2017_UL_v1 GlobalAlignment_2018_UL_v2
 ```
-[2019-08-16 22:29:15,500] INFO: Connecting to pro [frontier://PromptProd/CMS_CONDITIONS]
-Range               pro::GlobalAlignment_2017_UL_v1 Payload   pro::GlobalAlignment_2018_UL_v1 Payload
+[2019-08-21 22:49:14,435] INFO: Connecting to pro [frontier://PromptProd/CMS_CONDITIONS]
+Range               pro::GlobalAlignment_2017_UL_v1 Payload   pro::GlobalAlignment_2018_UL_v2 Payload
 ------------------  ----------------------------------------  ----------------------------------------
-[1, 313041)         =                                         =
-[313041, 316505)    fff98d5a97b8d878768307bd09cdcf240032db2e  d912ca8411848520757b6864cf1e6542037cd58b
+[1, 314472)         =                                         =
+[314472, 316505)    fff98d5a97b8d878768307bd09cdcf240032db2e  d912ca8411848520757b6864cf1e6542037cd58b
 [316505, 318228)    bef45457fb880d74615ec85c01329311638923ae  d912ca8411848520757b6864cf1e6542037cd58b
 [318228, 320377)    838199b3db3098213f4648a9a59144af8db631eb  d912ca8411848520757b6864cf1e6542037cd58b
 [320377, 322603)    838199b3db3098213f4648a9a59144af8db631eb  59a3e7ce9caebcbd3cbfa7bccd639267df1a017e
