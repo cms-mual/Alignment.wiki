@@ -12,3 +12,6 @@
 /SingleMuon/Run2016G-MuAlCalIsolatedMu-07Aug17-v1/ALCARECO: [278820, 280385]
 
 /SingleMuon/Run2016H-MuAlCalIsolatedMu-07Aug17-v1/ALCARECO: [281613, 284044]
+
+### Lumi block
+https://cms-service-dqm.web.cern.ch/cms-service-dqm/CAF/certification/Collisions16/13TeV/Cert_271036-284044_13TeV_PromptReco_Collisions16_JSON.txt
