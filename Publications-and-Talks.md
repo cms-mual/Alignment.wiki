@@ -12,6 +12,7 @@
 ### Weekly Talks
 * 11 June, 2018 - [Physics Validation of new Geometry](https://indico.cern.ch/event/735938/contributions/3035490/attachments/1665193/2670072/ALCADB_physicsValidation.pdf) - R. Mueller @ Alca/DB
 * 11 June, 2018 - [CSC and DT Track-based Alignment Procedure](https://indico.cern.ch/event/735938/contributions/3035490/attachments/1665193/2670852/2018MuonAlignment_v4_thompson.pdf) - A. Thompson @ Alca/DB
+* 28 May, 2018 - [Weak Modes in the Muon System](https://indico.cern.ch/event/695092/contributions/3008459/attachments/1657323/2653658/GMM_tracker_weak_modes_v3.pdf)
 
 ## Talks of interest by Collaborators
 * 18 June, 2018 - [Misalignment models: muon momentum resolution in 2017 MC](https://indico.cern.ch/event/737736/contributions/3044243/attachments/1669634/2677937/2018.06.18_GAbbiendi_MisalModels-MuonMomResol-MC2017_MuonPOG.pdf) - G. Abbiendi @ Muon POG
