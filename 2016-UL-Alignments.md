@@ -25,6 +25,8 @@ PhEDEx Request:
 https://cms-service-dqm.web.cern.ch/cms-service-dqm/CAF/certification/Collisions16/13TeV/ReReco/Final/Cert_271036-284044_13TeV_ReReco_07Aug2017_Collisions16_JSON.txt
 # IOVs
 Tracker DB: https://indico.cern.ch/event/853645/#3-ul-2016-further-studies-trac
+PV plot: https://indico.cern.ch/event/853645/contributions/3589998/attachments/1921308/3178634/UL16_SummaryPresentation_Alcadb.pdf#page=3
+
 ## IOV1
 271036 - 276314
 
