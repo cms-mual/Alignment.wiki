@@ -23,6 +23,9 @@ PhEDEx Request:
 1) https://cmsweb.cern.ch/phedex/prod/Request::View?request=1894473
 
 2) https://cmsweb.cern.ch/phedex/prod/Request::View?request=1939768
+
+3) https://cmsweb.cern.ch/phedex/prod/Request::View?request=1973002
+
 # Lumi block
 https://cms-service-dqm.web.cern.ch/cms-service-dqm/CAF/certification/Collisions16/13TeV/ReReco/Final/Cert_271036-284044_13TeV_ReReco_07Aug2017_Collisions16_JSON.txt
 # IOVs
