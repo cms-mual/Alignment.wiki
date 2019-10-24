@@ -1,3 +1,5 @@
+
+
 # 2016 Data
 Recommendation: use 271036 as the start of the IOV (first run of 2018A [1]) 
 
@@ -54,3 +56,16 @@ Align over: 281613 - 284044 (8.75 /fb)
 CMSSW release: CMSSW_10_6_4
 
 GT: 106X_dataRun2_UL2016TkAl_v24
+
+# UL 2016 Condition Upload
+## Related talks
+Tracker Sign-off: https://indico.cern.ch/event/848325/#3-ul-2016-sign-off-tracker-ali
+
+GPR Sign-off: https://indico.cern.ch/event/854617/#6-ul-2016-sign-off-gpr
+
+## DT
+# Latest tag
+DTAlignment_2018_UL_v2
+
+# New tags
+data_DT-1100-111111_2016UL_IOV1_CMSSW106_JSON-271036-276314_dataRun2_MuAl_v1_01.db: b35397b24393119b1d4225da1973adef3d69946c
