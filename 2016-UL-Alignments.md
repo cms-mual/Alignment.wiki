@@ -327,7 +327,6 @@ def getPayLoad():
   print "check payload"
   for x in tagList:
     tmp = "conddb --db {arg} list {tagNameI}".format(**getDet(x))
-    print tmp
     runCMD(tmp)
 
 def getBaseDB():
