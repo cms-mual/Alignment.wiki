@@ -274,3 +274,99 @@ Since: Run   Insertion Time              Payload                                
 
 ### data_GPR_short.txt
 { "destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS", "destinationTags": { "GlobalAlignment_2016_UL_v1": {} }, "inputTag": "GlobalPositionRcd", "since": null, "userText": "2016 UL ReReco GlobalPositionRcd" }
+
+
+## Upload script
+```
+import os
+
+DT = ["data_DT-1100-111111_2016UL_IOV1_CMSSW106_JSON-271036-276314_dataRun2_MuAl_v1_01.db", "data_DT-1100-111111_2016UL_IOV2_CMSSW106_JSON-276315-280927_dataRun2_MuAl_v1_01.db", "data_DT-1100-111111_2016UL_IOV3_CMSSW106_JSON-280928-284044_dataRun2_MuAl_v1_01.db"]
+
+CSC = ["data_CSC-1100-110001_2016UL_IOV1_CMSSW106_JSON-271036-276314_dataRun2_MuAl_v1_01.db", "data_CSC-1100-110001_2016UL_IOV2_CMSSW106_JSON-276315-280927_dataRun2_MuAl_v1_01.db", "data_CSC-1100-110001_2016UL_IOV3_CMSSW106_JSON-280928-284044_dataRun2_MuAl_v1_01.db"]
+
+GPR = ["GPR_Oct5_2019_SW1064_GT106X_dataRun2_UL2016TkAl_v24_IOV1_dL4_iter1.db", "GPR_Oct6_2019_SW1064_GT106X_dataRun2_UL2016TkAl_v24_IOV2_dL4_iter1.db", "GPR_Oct7_2019_SW1064_GT106X_dataRun2_UL2016TkAl_v24_IOV3_dL4_iter1.db"]
+
+IOVs = [[271036, 276314], [276315, 280927], [280928, 284044]]
+start, end = 271036, 284044
+
+lDT = "DTAlignment_2018_UL_v2"
+lCSC = "CSCAlignment_2018_UL_v3"
+lGPR = "GlobalAlignment_2018_UL_v2"
+
+nDT = "DTAlignment_2016_UL_v1"
+nCSC = "CSCAlignment_2016_UL_v1"
+nGPR = "GlobalAlignment_2016_UL_v1"
+#++++++++++++++++++++++++++++++++++++++++++++++++++++
+tagNameDT = "DTAlignmentRcd"
+tagNameCSC = "CSCAlignmentRcd"
+tagNameGPR,tmpNameGPR = "GlobalPositionRcd", "IdealGeometry"
+baseDT = "data_DT_short.db"
+baseCSC = "data_CSC_short.db"
+baseGPR = "data_GPR_short.db"
+tagList = []
+tagList.extend(DT)
+tagList.extend(CSC)
+tagList.extend(GPR)
+baseList = [baseDT, baseCSC, baseGPR]
+log = """{{ "destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS", "destinationTags": {{ "{newTagName}": {{}} }}, "inputTag": "{tagNameT}", "since": null, "userText": "{userText}" }}"""
+
+def getDet(x_):
+  i = -1
+  if x_ in DT: i = DT.index(x_)
+  if x_ in CSC: i = CSC.index(x_)
+  if x_ in GPR: i = GPR.index(x_)
+  if "DT" in x_: return {'arg':x_, 'base':baseDT, 'tagNameI':tagNameDT, 'tagNameT':tagNameDT, 'lDB':lDT, 'sRun':IOVs[i][0], 'eRun':IOVs[i][1], 'iStart':start-1, 'iEnd':end+1, 'newTagName':nDT, 'userText':"2016 UL ReReco DTAlignmentRcd"}
+  if "CSC" in x_: return {'arg':x_, 'base':baseCSC, 'tagNameI':tagNameCSC, 'tagNameT':tagNameCSC, 'lDB':lCSC, 'sRun':IOVs[i][0], 'eRun':IOVs[i][1], 'iStart':start-1, 'iEnd':end+1, 'newTagName':nCSC, 'userText':"2016 UL ReReco CSCAlignmentRcd"}
+  if "GPR" in x_: return {'arg':x_, 'base':baseGPR, 'tagNameI':tmpNameGPR, 'tagNameT':tagNameGPR, 'lDB':lGPR, 'sRun':IOVs[i][0], 'eRun':IOVs[i][1], 'iStart':start-1, 'iEnd':end+1, 'newTagName':nGPR, 'userText':"2016 UL ReReco GlobalPositionRcd"}
+
+def runCMD(x_):
+  print x_
+  os.system(x_)
+
+def getPayLoad():
+  print "check payload"
+  for x in tagList:
+    tmp = "conddb --db {arg} list {tagNameI}".format(**getDet(x))
+    print tmp
+    runCMD(tmp)
+
+def getBaseDB():
+  print "get base DB"
+  for x in baseList:
+    if x in os.listdir("."):
+      print x+" exist"
+      os.system("rm "+x)
+    tmp = "conddb_import -c sqlite_file:{base} -f frontier://FrontierProd/CMS_CONDITIONS -i {lDB} -t {tagNameT} -b 0 -e {iStart}".format(**getDet(x))
+    runCMD(tmp)
+    tmp2 = "conddb --db {arg} list {tagNameT}".format(**getDet(x))
+    runCMD(tmp2)
+
+def importTags():
+  print "import tags"
+  for x in tagList:
+    tmp = "conddb_import -c sqlite:{base} -f sqlite:{arg} -i {tagNameI} -t {tagNameT} -b {sRun} -e {eRun}".format(**getDet(x))
+    runCMD(tmp)
+
+def addNextTags():
+  print "add tags"
+  for x in baseList:
+    tmp = "conddb_import -c sqlite:{base} -f frontier://FrontierProd/CMS_CONDITIONS -i {lDB} -t {tagNameT} -b {iEnd}".format(**getDet(x))
+    runCMD(tmp)
+
+def printFinalDB():
+  for x in baseList:
+    tmp = "conddb --db {arg} list {tagNameT}".format(**getDet(x))
+    runCMD(tmp)
+
+def writeTXT():
+  for x in baseList:
+    of = open(x.replace(".db",".txt"),"w")
+    of.write(log.format(**getDet(x)))
+
+getPayLoad()
+getBaseDB()
+importTags()
+addNextTags()
+printFinalDB()
+writeTXT()
+```
