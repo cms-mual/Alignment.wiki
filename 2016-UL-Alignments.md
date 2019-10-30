@@ -67,8 +67,210 @@ Tracker Sign-off: https://indico.cern.ch/event/848325/#3-ul-2016-sign-off-tracke
 GPR Sign-off: https://indico.cern.ch/event/854617/#6-ul-2016-sign-off-gpr
 
 ## DT
-# Latest tag
+### Latest tag
 DTAlignment_2018_UL_v2
 
-# New tags
+### New tags
 data_DT-1100-111111_2016UL_IOV1_CMSSW106_JSON-271036-276314_dataRun2_MuAl_v1_01.db: b35397b24393119b1d4225da1973adef3d69946c
+
+data_DT-1100-111111_2016UL_IOV2_CMSSW106_JSON-276315-280927_dataRun2_MuAl_v1_01.db: 7c6b0af035705fadd7595f6894318cee7d98fcf8
+
+data_DT-1100-111111_2016UL_IOV3_CMSSW106_JSON-280928-284044_dataRun2_MuAl_v1_01.db: a996ba8817087c1776243704193d82af8e4be917
+
+### Copy DB
+conddb_import -c sqlite_file:data_DT_short.db -f frontier://FrontierProd/CMS_CONDITIONS -i DTAlignment_2018_UL_v2 -t DTAlignmentRcd -b 0 -e 271035
+
+
+### Print list
+conddb --db data_DT_short.db list DTAlignmentRcd
+```
+Since: Run   Insertion Time              Payload                                   Object Type
+-----------  --------------------------  ----------------------------------------  -----------
+1            2019-10-30 22:07:36.179679  c73311ece81a057ac0a2a1454386161493b22120  Alignments
+126000       2019-10-30 22:07:36.187195  c73153c55efbd075487478adef4e4b7b0f9a46c8  Alignments
+157866       2019-10-30 22:07:36.194722  66e71c4cf462348272da41cad7336a931731dc0e  Alignments
+185189       2019-10-30 22:07:36.200694  f5c7f7aa1a88dfc870038b0fe53987c98562fe33  Alignments
+233238       2019-10-30 22:07:36.211516  00589442fc0fba38c9f147c42a36e53df27b8d59  Alignments
+238341       2019-10-30 22:07:36.218340  9cbd0edce1a92f0b7d6fb19a26b659f1bfa80336  Alignments
+250933       2019-10-30 22:07:36.225266  78ec2669108f782c813ff90d2bd6bfc76a6ace79  Alignments
+```
+
+### Import tags
+conddb_import -c sqlite:data_DT_short.db -f sqlite:data_DT-1100-111111_2016UL_IOV1_CMSSW106_JSON-271036-276314_dataRun2_MuAl_v1_01.db -i DTAlignmentRcd -t DTAlignmentRcd -b 271036 -e 276314
+
+conddb_import -c sqlite:data_DT_short.db -f sqlite:data_DT-1100-111111_2016UL_IOV2_CMSSW106_JSON-276315-280927_dataRun2_MuAl_v1_01.db -i DTAlignmentRcd -t DTAlignmentRcd -b 276315 -e 280927
+
+
+conddb_import -c sqlite:data_DT_short.db -f sqlite:data_DT-1100-111111_2016UL_IOV3_CMSSW106_JSON-280928-284044_dataRun2_MuAl_v1_01.db -i DTAlignmentRcd -t DTAlignmentRcd -b 280928 -e 284044
+
+### Append later run tags
+conddb_import -c sqlite:data_DT_short.db -f frontier://FrontierProd/CMS_CONDITIONS -i DTAlignment_2018_UL_v2 -t DTAlignmentRcd -b 284045
+
+### Check final DB
+conddb --db data_DT_short.db list DTAlignmentRcd
+```
+Since: Run   Insertion Time              Payload                                   Object Type
+-----------  --------------------------  ----------------------------------------  -----------
+1            2019-10-30 22:07:36.179679  c73311ece81a057ac0a2a1454386161493b22120  Alignments
+126000       2019-10-30 22:07:36.187195  c73153c55efbd075487478adef4e4b7b0f9a46c8  Alignments
+157866       2019-10-30 22:07:36.194722  66e71c4cf462348272da41cad7336a931731dc0e  Alignments
+185189       2019-10-30 22:07:36.200694  f5c7f7aa1a88dfc870038b0fe53987c98562fe33  Alignments
+233238       2019-10-30 22:07:36.211516  00589442fc0fba38c9f147c42a36e53df27b8d59  Alignments
+238341       2019-10-30 22:07:36.218340  9cbd0edce1a92f0b7d6fb19a26b659f1bfa80336  Alignments
+250933       2019-10-30 22:07:36.225266  78ec2669108f782c813ff90d2bd6bfc76a6ace79  Alignments
+271036       2019-10-30 22:07:40.066763  b35397b24393119b1d4225da1973adef3d69946c  Alignments
+276315       2019-10-30 22:07:40.777857  7c6b0af035705fadd7595f6894318cee7d98fcf8  Alignments
+280928       2019-10-30 22:07:41.564970  a996ba8817087c1776243704193d82af8e4be917  Alignments
+284045       2019-10-30 22:07:46.489333  e6e7e3db0821d29cb9954034f243b06b90708c1a  Alignments
+293466       2019-10-30 22:07:46.495805  cbbf431b2ad8aab5d570070bd889d9c04fc21311  Alignments
+297049       2019-10-30 22:07:46.504300  a96ff5d1c0695c474424099048dd30253be30877  Alignments
+300817       2019-10-30 22:07:46.510525  113e8bcb0d359ba5714a961909c47c4564d3dd7d  Alignments
+304000       2019-10-30 22:07:46.517760  83998ac5dd182c22e7dde0bc33edbe1357258aeb  Alignments
+307082       2019-10-30 22:07:46.528715  2e8d0cea957f4855541d0209b69404ccf23509a8  Alignments
+313041       2019-10-30 22:07:46.536711  85ca6e7bd4d895b40f146011df2c76ed35c8dccc  Alignments
+314472       2019-10-30 22:07:46.542536  97b210a7e66b734eb8a738bc7ecb3b3dfc680980  Alignments
+320377       2019-10-30 22:07:46.561710  4ace088d2fcbeb8f0e648daa57d4dedb4f01c0c8  Alignments
+322603       2019-10-30 22:07:46.567622  a47d040149aad5bf8ce1efcfbe1429b253bf64ee  Alignments
+```
+
+### data_DT_short.txt
+{ "destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS", "destinationTags": { "DTAlignment_2016_UL_v1": {} }, "inputTag": "DTAlignmentRcd", "since": null, "userText": "2016 UL ReReco DTAlignmentRcd" }
+
+
+
+## CSC
+### Latest tag
+CSCAlignment_2018_UL_v3
+
+### New tags
+data_CSC-1100-110001_2016UL_IOV1_CMSSW106_JSON-271036-276314_dataRun2_MuAl_v1_01.db: 33635204c7b5e8db12be492d9e1bd61673ac6732
+
+data_CSC-1100-110001_2016UL_IOV2_CMSSW106_JSON-276315-280927_dataRun2_MuAl_v1_01.db: 85f7ac17e8d01dc340c2447f8759515d2f480184
+
+data_CSC-1100-110001_2016UL_IOV3_CMSSW106_JSON-280928-284044_dataRun2_MuAl_v1_01.db:
+cd4a273738faf96f8e2b8a24d46d3e3b81fe6c95
+
+### Copy DB
+conddb_import -c sqlite_file:data_CSC_short.db -f frontier://FrontierProd/CMS_CONDITIONS -i CSCAlignment_2018_UL_v3 -t CSCAlignmentRcd -b 0 -e 271035
+
+### Print list
+conddb --db data_CSC_short.db list CSCAlignmentRcd
+```
+Since: Run   Insertion Time              Payload                                   Object Type
+-----------  --------------------------  ----------------------------------------  -----------
+1            2019-10-30 22:07:37.672862  026fe1ec9ee55023890fda434bae581302838833  Alignments
+126000       2019-10-30 22:07:37.678616  bbb4c95ed02de6c5531fbdd4a569ef4613f056bf  Alignments
+157866       2019-10-30 22:07:37.685544  e95d92cd4c845ea008b1be75faeae5018ad91ebc  Alignments
+185189       2019-10-30 22:07:37.691996  5c65c6dcfc597cc4a7af16c3db3efa958c0b3087  Alignments
+250933       2019-10-30 22:07:37.699651  d41465cae4d75b4054822a21df6af8a330091a1a  Alignments
+```
+
+### Import tags
+conddb_import -c sqlite:data_CSC_short.db -f sqlite:data_CSC-1100-110001_2016UL_IOV1_CMSSW106_JSON-271036-276314_dataRun2_MuAl_v1_01.db -i CSCAlignmentRcd -t CSCAlignmentRcd -b 271036 -e 276314
+
+conddb_import -c sqlite:data_CSC_short.db -f sqlite:data_CSC-1100-110001_2016UL_IOV2_CMSSW106_JSON-276315-280927_dataRun2_MuAl_v1_01.db -i CSCAlignmentRcd -t CSCAlignmentRcd -b 276315 -e 280927
+
+conddb_import -c sqlite:data_CSC_short.db -f sqlite:data_CSC-1100-110001_2016UL_IOV3_CMSSW106_JSON-280928-284044_dataRun2_MuAl_v1_01.db -i CSCAlignmentRcd -t CSCAlignmentRcd -b 280928 -e 284044
+
+### Append later run tags
+conddb_import -c sqlite:data_CSC_short.db -f frontier://FrontierProd/CMS_CONDITIONS -i CSCAlignment_2018_UL_v3 -t CSCAlignmentRcd -b 284045
+
+### Check final DB
+conddb --db data_CSC_short.db list CSCAlignmentRcd
+```
+Since: Run   Insertion Time              Payload                                   Object Type
+-----------  --------------------------  ----------------------------------------  -----------
+1            2019-10-30 22:07:37.672862  026fe1ec9ee55023890fda434bae581302838833  Alignments
+126000       2019-10-30 22:07:37.678616  bbb4c95ed02de6c5531fbdd4a569ef4613f056bf  Alignments
+157866       2019-10-30 22:07:37.685544  e95d92cd4c845ea008b1be75faeae5018ad91ebc  Alignments
+185189       2019-10-30 22:07:37.691996  5c65c6dcfc597cc4a7af16c3db3efa958c0b3087  Alignments
+250933       2019-10-30 22:07:37.699651  d41465cae4d75b4054822a21df6af8a330091a1a  Alignments
+271036       2019-10-30 22:07:42.311685  33635204c7b5e8db12be492d9e1bd61673ac6732  Alignments
+276315       2019-10-30 22:07:43.119709  85f7ac17e8d01dc340c2447f8759515d2f480184  Alignments
+280928       2019-10-30 22:07:43.801130  cd4a273738faf96f8e2b8a24d46d3e3b81fe6c95  Alignments
+284045       2019-10-30 22:07:47.333682  8c6841aaf4fb53cfcf3aec57aa630a19eccc6013  Alignments
+293466       2019-10-30 22:07:47.341124  0ab8834ad8d67a4bf73311be521ccee6cb6b71d7  Alignments
+297049       2019-10-30 22:07:47.348927  ca997811445961ddb4c964a02ca22ed4a44117ec  Alignments
+300817       2019-10-30 22:07:47.354930  a01c9d976ab4ca5e36f8757eea4412cfecc07390  Alignments
+304000       2019-10-30 22:07:47.361806  c0aa126feff8ccd07491faa6b2ca03954b664a57  Alignments
+307082       2019-10-30 22:07:47.368678  684e4a7182abeebfe6b9dddd5ce41ac54e2059f2  Alignments
+313041       2019-10-30 22:07:47.400619  25c002b179e37876ee27f49e35b119ff92105bc6  Alignments
+314472       2019-10-30 22:07:47.410840  be1743fc3978eb3ece71781130c6473b25a207e0  Alignments
+320377       2019-10-30 22:07:47.420184  e099f2e961641b0feac6058995ac25991905ed44  Alignments
+322603       2019-10-30 22:07:47.431189  682f670532ddead56a55e157ac57fa5177ae2e7e  Alignments
+```
+
+### data_CSC_short.txt
+{ "destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS", "destinationTags": { "CSCAlignment_2016_UL_v1": {} }, "inputTag": "CSCAlignmentRcd", "since": null, "userText": "2016 UL ReReco CSCAlignmentRcd"
+
+## GPR
+### Latest tag
+GlobalAlignment_2018_UL_v2
+
+### New tags
+GPR_Oct5_2019_SW1064_GT106X_dataRun2_UL2016TkAl_v24_IOV1_dL4_iter1.db: 684b673ebc4eb3c10eba3b508a7b793e7f3a8f93
+
+GPR_Oct6_2019_SW1064_GT106X_dataRun2_UL2016TkAl_v24_IOV2_dL4_iter1.db: 43a1b9264ceec15beade51260fc4654a00653ef9
+
+GPR_Oct7_2019_SW1064_GT106X_dataRun2_UL2016TkAl_v24_IOV3_dL4_iter1.db: 5ef6fa2013def65768857566e82dc5806953cbd5
+
+### Copy DB
+conddb_import -c sqlite_file:data_GPR_short.db -f frontier://FrontierProd/CMS_CONDITIONS -i GlobalAlignment_2018_UL_v2 -t GlobalPositionRcd -b 0 -e 271035
+
+### Print DB
+conddb --db data_GPR_short.db list GlobalPositionRcd
+```
+Since: Run   Insertion Time              Payload                                   Object Type
+-----------  --------------------------  ----------------------------------------  -----------
+1            2019-10-30 22:07:38.972129  bebab3b872ed1374f553b40874eabeed7083bc68  Alignments
+111462       2019-10-30 22:07:38.973438  f11ab0bbcc7a5a62bd7cedd16abef7237296af5a  Alignments
+125597       2019-10-30 22:07:38.974670  715c012706896ec0f544aa98db2ac01298a998de  Alignments
+125913       2019-10-30 22:07:38.976111  ac4ea80e58fc9916c0ec040021710baec5b6dbee  Alignments
+126000       2019-10-30 22:07:38.977171  29ae6df8edf5529a71539f6fb9bde1737d5e15f0  Alignments
+157866       2019-10-30 22:07:38.978257  1fed0c079b602f496c143f9053938ad34b94aee4  Alignments
+185189       2019-10-30 22:07:38.979459  a4fa987fd3e5fce7709bd57bd25c01969de134f1  Alignments
+233238       2019-10-30 22:07:38.980683  682477060c27c698b3e346e58d18c175afebe073  Alignments
+250933       2019-10-30 22:07:38.981880  68163d6221b5ca1e76ab8aeb0f987c74ddb14373  Alignments
+```
+
+### Import tags
+conddb_import -c sqlite:data_GPR_short.db -f sqlite:GPR_Oct5_2019_SW1064_GT106X_dataRun2_UL2016TkAl_v24_IOV1_dL4_iter1.db -i IdealGeometry -t GlobalPositionRcd -b 271036 -e 276314
+
+conddb_import -c sqlite:data_GPR_short.db -f sqlite:GPR_Oct6_2019_SW1064_GT106X_dataRun2_UL2016TkAl_v24_IOV2_dL4_iter1.db -i IdealGeometry -t GlobalPositionRcd -b 276315 -e 280927
+
+conddb_import -c sqlite:data_GPR_short.db -f sqlite:GPR_Oct7_2019_SW1064_GT106X_dataRun2_UL2016TkAl_v24_IOV3_dL4_iter1.db -i IdealGeometry -t GlobalPositionRcd -b 280928 -e 284044
+
+### Append later run tags
+conddb_import -c sqlite:data_GPR_short.db -f frontier://FrontierProd/CMS_CONDITIONS -i GlobalAlignment_2018_UL_v2 -t GlobalPositionRcd -b 284045
+
+### Check final DB
+conddb --db data_GPR_short.db list GlobalPositionRcd
+```
+Since: Run   Insertion Time              Payload                                   Object Type
+-----------  --------------------------  ----------------------------------------  -----------
+1            2019-10-30 22:07:38.972129  bebab3b872ed1374f553b40874eabeed7083bc68  Alignments
+111462       2019-10-30 22:07:38.973438  f11ab0bbcc7a5a62bd7cedd16abef7237296af5a  Alignments
+125597       2019-10-30 22:07:38.974670  715c012706896ec0f544aa98db2ac01298a998de  Alignments
+125913       2019-10-30 22:07:38.976111  ac4ea80e58fc9916c0ec040021710baec5b6dbee  Alignments
+126000       2019-10-30 22:07:38.977171  29ae6df8edf5529a71539f6fb9bde1737d5e15f0  Alignments
+157866       2019-10-30 22:07:38.978257  1fed0c079b602f496c143f9053938ad34b94aee4  Alignments
+185189       2019-10-30 22:07:38.979459  a4fa987fd3e5fce7709bd57bd25c01969de134f1  Alignments
+233238       2019-10-30 22:07:38.980683  682477060c27c698b3e346e58d18c175afebe073  Alignments
+250933       2019-10-30 22:07:38.981880  68163d6221b5ca1e76ab8aeb0f987c74ddb14373  Alignments
+271036       2019-10-30 22:07:44.458479  684b673ebc4eb3c10eba3b508a7b793e7f3a8f93  Alignments
+276315       2019-10-30 22:07:45.083003  43a1b9264ceec15beade51260fc4654a00653ef9  Alignments
+280928       2019-10-30 22:07:45.787849  5ef6fa2013def65768857566e82dc5806953cbd5  Alignments
+284045       2019-10-30 22:07:48.225848  7f794ee33f398dc10431fbf459d328cf167c1c13  Alignments
+293466       2019-10-30 22:07:48.227215  a38e5ed21b79a3b50efd7ff735cc054f070e4415  Alignments
+297049       2019-10-30 22:07:48.228251  cf403b0b4391bdc6b4d949c5da740a4631a33cd9  Alignments
+300817       2019-10-30 22:07:48.229475  9c82ef40a18decc7de1300c5340f43c3ec9d9547  Alignments
+304000       2019-10-30 22:07:48.230926  cc19d5f61e7ee5ec19a6f8bc50a3e07abff9269f  Alignments
+307082       2019-10-30 22:07:48.232480  41669f34eb927bf1468e66abc56a850d581d573a  Alignments
+313041       2019-10-30 22:07:48.233544  fff98d5a97b8d878768307bd09cdcf240032db2e  Alignments
+314472       2019-10-30 22:07:48.234687  d912ca8411848520757b6864cf1e6542037cd58b  Alignments
+320377       2019-10-30 22:07:48.235735  59a3e7ce9caebcbd3cbfa7bccd639267df1a017e  Alignments
+322603       2019-10-30 22:07:48.236849  15c2fbdd7a3299b19f5eaaeedc80f89b85cad463  Alignments
+```
+
+### data_GPR_short.txt
+{ "destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS", "destinationTags": { "GlobalAlignment_2016_UL_v1": {} }, "inputTag": "GlobalPositionRcd", "since": null, "userText": "2016 UL ReReco GlobalPositionRcd" }
