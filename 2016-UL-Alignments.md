@@ -136,7 +136,18 @@ Since: Run   Insertion Time              Payload                                
 ### data_DT_short.txt
 { "destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS", "destinationTags": { "DTAlignment_2016_UL_v1": {} }, "inputTag": "DTAlignmentRcd", "since": null, "userText": "2016 UL ReReco DTAlignmentRcd" }
 
-
+### Upload check
+conddb diff DTAlignment_2016_UL_v1 DTAlignment_2018_UL_v2
+```
+Range               pro::DTAlignment_2016_UL_v1 Payload       pro::DTAlignment_2018_UL_v2 Payload
+------------------  ----------------------------------------  ----------------------------------------
+[1, 271036)         =                                         =
+[271036, 271952)    b35397b24393119b1d4225da1973adef3d69946c  78ec2669108f782c813ff90d2bd6bfc76a6ace79
+[271952, 276315)    b35397b24393119b1d4225da1973adef3d69946c  e6e7e3db0821d29cb9954034f243b06b90708c1a
+[276315, 280928)    7c6b0af035705fadd7595f6894318cee7d98fcf8  e6e7e3db0821d29cb9954034f243b06b90708c1a
+[280928, 284045)    a996ba8817087c1776243704193d82af8e4be917  e6e7e3db0821d29cb9954034f243b06b90708c1a
+[284045, Infinity)  =                                         =
+```
 
 ## CSC
 ### Latest tag
@@ -202,6 +213,19 @@ Since: Run   Insertion Time              Payload                                
 
 ### data_CSC_short.txt
 { "destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS", "destinationTags": { "CSCAlignment_2016_UL_v1": {} }, "inputTag": "CSCAlignmentRcd", "since": null, "userText": "2016 UL ReReco CSCAlignmentRcd"
+
+### Upload check
+conddb diff CSCAlignment_2016_UL_v1 CSCAlignment_2018_UL_v3
+```
+Range               pro::CSCAlignment_2016_UL_v1 Payload      pro::CSCAlignment_2018_UL_v3 Payload
+------------------  ----------------------------------------  ----------------------------------------
+[1, 271036)         =                                         =
+[271036, 271952)    33635204c7b5e8db12be492d9e1bd61673ac6732  d41465cae4d75b4054822a21df6af8a330091a1a
+[271952, 276315)    33635204c7b5e8db12be492d9e1bd61673ac6732  8c6841aaf4fb53cfcf3aec57aa630a19eccc6013
+[276315, 280928)    85f7ac17e8d01dc340c2447f8759515d2f480184  8c6841aaf4fb53cfcf3aec57aa630a19eccc6013
+[280928, 284045)    cd4a273738faf96f8e2b8a24d46d3e3b81fe6c95  8c6841aaf4fb53cfcf3aec57aa630a19eccc6013
+[284045, Infinity)  =                                         =
+```
 
 ## GPR
 ### Latest tag
@@ -275,6 +299,18 @@ Since: Run   Insertion Time              Payload                                
 ### data_GPR_short.txt
 { "destinationDatabase": "oracle://cms_orcon_prod/CMS_CONDITIONS", "destinationTags": { "GlobalAlignment_2016_UL_v1": {} }, "inputTag": "GlobalPositionRcd", "since": null, "userText": "2016 UL ReReco GlobalPositionRcd" }
 
+### Upload check
+conddb diff GlobalAlignment_2016_UL_v1 GlobalAlignment_2018_UL_v2
+```
+Range               pro::GlobalAlignment_2016_UL_v1 Payload   pro::GlobalAlignment_2018_UL_v2 Payload
+------------------  ----------------------------------------  ----------------------------------------
+[1, 271036)         =                                         =
+[271036, 271952)    684b673ebc4eb3c10eba3b508a7b793e7f3a8f93  68163d6221b5ca1e76ab8aeb0f987c74ddb14373
+[271952, 276315)    684b673ebc4eb3c10eba3b508a7b793e7f3a8f93  7f794ee33f398dc10431fbf459d328cf167c1c13
+[276315, 280928)    43a1b9264ceec15beade51260fc4654a00653ef9  7f794ee33f398dc10431fbf459d328cf167c1c13
+[280928, 284045)    5ef6fa2013def65768857566e82dc5806953cbd5  7f794ee33f398dc10431fbf459d328cf167c1c13
+[284045, Infinity)  =                                         =
+```
 
 ## Upload script
 ```
