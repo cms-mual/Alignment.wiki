@@ -66,6 +66,13 @@ Tracker Sign-off: https://indico.cern.ch/event/848325/#3-ul-2016-sign-off-tracke
 
 GPR Sign-off: https://indico.cern.ch/event/854617/#6-ul-2016-sign-off-gpr
 
+## Muon alignment talks
+Alignment: https://indico.cern.ch/event/854616/#8-ul-2016-status-report-muon-a
+
+Physics validation: https://indico.cern.ch/event/854617/#5-ul-2016-muon-alignment-sign
+
+Sign-off: https://indico.cern.ch/event/859480/#3-ul-2016-sign-off-muongpr
+
 ## DT
 ### Latest tag
 DTAlignment_2018_UL_v2
