@@ -17,6 +17,30 @@ After running ~/PlottingTools/RunPlotting.sh, the comparison plots get uploaded 
 
 ```http://cms-mual.web.cern.ch/cms-mual/tmp/<xml_name>```
 
+## Condor Commands
+* `condor_q -hold -better-analyze [ID]`
+* `condor_release`
+* `condor_q -hold -af HoldReason`
+* `condor_ssh_to_job [jobID]`
+
+    * `condor_submit` : Submit the  job to HTCondor pool
+
+    * `condor_rm` : Remove the job from the pool
+
+    * `condor_q` : List the jobs which are remained at current
+
+    * `condor_qedit` : Edit the parameter of Job ClassAds
+
+    * `ondor_status` : List the machines which are connected
+
+    * `condor_hold` : Change the status of job to “Hold”
+
+    * `condor_release` : Release “hold” state for specific job
+
+    * `condor_tail` : Show the running job’s stdout or stderr 
+
+
+
 #### Making a Filelist
 Example:
 ```eos find /store/data/Run2018A/SingleMuon/ALCARECO/MuAlCalIsolatedMu-PromptReco-v1/ | grep root > SingleMuon_2018ABC-master-filelist.list```
