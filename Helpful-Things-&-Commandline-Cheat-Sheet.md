@@ -1,3 +1,4 @@
+## Muon Alignment Key Paths and Directories
 #### JSON file location:  
 `/afs/cern.ch/cms/CAF/CMSCOMM/COMM_DQM/certification/Collisions18/13TeV/PromptReco/Cert_314472-316271_13TeV_PromptReco_Collisions18_JSON.txt`
 
@@ -32,7 +33,7 @@ After running ~/PlottingTools/RunPlotting.sh, the comparison plots get uploaded 
 
 
 
-#### Making a Filelist
+## Making a Filelist
 Example:
 ```eos find /store/data/Run2018A/SingleMuon/ALCARECO/MuAlCalIsolatedMu-PromptReco-v1/ | grep root > SingleMuon_2018ABC-master-filelist.list```
 
@@ -45,7 +46,7 @@ Then use Create_InputList.py (along with a JSON file if you are making a list fr
 ```python Create_InputList.py```
 
 
-#### BrilCalc
+## BrilCalc
 ```
  brilcalc lumi -i  Cert_314472-316271_13TeV_PromptReco_Collisions18_JSON_v2.txt -u /fb
 ```
@@ -59,7 +60,7 @@ pip show brilws
 ```
 [Brilcalc Quick Start guide](https://twiki.cern.ch/twiki/bin/viewauth/CMS/BrilcalcQuickStart)
 
-#### DASGOCLIENT
+## DASGOCLIENT
 
 be sure to voms-proxy-init -voms cms !!!
 
@@ -121,23 +122,23 @@ e.g.,
 }
 ```
 
-#### XRDCP redirectors:
+## XRDCP redirectors:
 
 FNAL: root://cmsxrootd.fnal.gov//store/foo/bar
 
 Global: root://cmsxrootd.fnal.gov//
 
 
-#### Group Fuse Mount Path:
+## Group Fuse Mount Path:
 /eos/cms/store/group/alca_muonalign
 
 
-#### Get a new Grid Cert:
+## Get a new Grid Cert:
 
 https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookStartingGrid#BasicGrid
 
 
-#### 2019 AlCaDB tutorial
+## 2019 AlCaDB tutorial
 
 https://indico.cern.ch/event/828624/
 
