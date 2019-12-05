@@ -18,26 +18,17 @@ After running ~/PlottingTools/RunPlotting.sh, the comparison plots get uploaded 
 ```http://cms-mual.web.cern.ch/cms-mual/tmp/<xml_name>```
 
 ## Condor Commands
-* `condor_q -hold -better-analyze [ID]`
-* `condor_release`
-* `condor_q -hold -af HoldReason`
+* `condor_q -hold -af HoldReason` : check the reason for held jobs
+* `condor_q -hold -better-analyze [ID]`  : deeper analysis for held jobs
 * `condor_ssh_to_job [jobID]`
-
-    * `condor_submit` : Submit the  job to HTCondor pool
-
-    * `condor_rm` : Remove the job from the pool
-
-    * `condor_q` : List the jobs which are remained at current
-
-    * `condor_qedit` : Edit the parameter of Job ClassAds
-
-    * `ondor_status` : List the machines which are connected
-
-    * `condor_hold` : Change the status of job to “Hold”
-
-    * `condor_release` : Release “hold” state for specific job
-
-    * `condor_tail` : Show the running job’s stdout or stderr 
+* `condor_submit` : Submit the  job to HTCondor pool
+* `condor_rm` : Remove the job from the pool
+* `condor_q` : List the jobs which are remained at current
+* `condor_qedit` : Edit the parameter of Job ClassAds
+* `condor_status` : List the machines which are connected
+* `condor_hold` : Change the status of job to “Hold”
+* `condor_release` : Release “hold” state for specific job
+* `condor_tail` : Show the running job’s stdout or stderr 
 
 
 
