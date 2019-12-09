@@ -23,7 +23,7 @@ After running ~/PlottingTools/RunPlotting.sh, the comparison plots get uploaded 
 * `condor_q -hold -better-analyze [ID]`  : deeper analysis for held jobs
 * `condor_ssh_to_job [jobID]`
 * `condor_submit` : Submit the  job to HTCondor pool
-* `condor_rm` : Remove the job from the pool
+* `condor_rm` : Remove the job from the pool. Use option `-all` to remove all
 * `condor_q` : List the jobs which are remained at current
 * `condor_qedit` : Edit the parameter of Job ClassAds
 * `condor_status` : List the machines which are connected
