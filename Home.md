@@ -171,3 +171,23 @@ https://twiki.cern.ch/twiki/bin/view/CMSPublic/TrackerPerformanceRun2Legacy
 |export PATH=$HOME/.local/bin:/afs/cern.ch/cms/lumi/brilconda-X.Y.Z/bin:$PATH| source brilcalc| |
 | eos quota \| grep "alca_muonalign" -A 5 | Check eos quota for alca muonalignment space | |
 |conddb copy  inputtag.db [nameyou want/not same as tag] --destdb <arb_name>.db --from 304911 --to 304912 | copy db from conddb | conddb copy tag CSCAlignmentErrorExtended_2017B --destdb CSCAlignmentErrorExtended_2017B_validation_21July2017.db |
+
+## Fireworks with GEM README:
+'
+cmsrel CMSSW_11_2_X_2020-11-18-1600
+cd CMSSW_11_2_X_2020-11-18-1600/src/
+cmsenv
+cp /afs/cern.ch/user/g/grnewton/public/FireworksDebug/CMSSW_11_2_X_2020-11-11-1100/src/cmsSimGeom-2021.root .
+cp /afs/cern.ch/user/g/grnewton/public/FireworksDebug/CMSSW_11_2_X_2020-11-11-1100/src/mc_sample.root .
+cmsShow --sim-geom-file cmsSimGeom-2021.root mc_sample.root
+'
+If CMSSW_11_2_X_2020-11-18-1600 not working, use any 11_2_x release. 
+If a new geometry file is needed, it can be produced with this line: pp or mc
+'
+cmsRun Fireworks/Geometry/python/dumpSimGeometry_cfg.py tag=“2021"
+cmsRun Fireworks/Geometry/python/dumpRecoGeometry_cfg.py tag=“2021"
+'
+Also, use your own data, instead of mc_sample.root.
+
+## Validation plot script readme
+https://twiki.cern.ch/twiki/bin/view/CMSPublic/SWGuideMuonAlignValidationPlots?redirectedfrom=CMS.SWGuideMuonAlignValidationPlots#How_to_draw_it
