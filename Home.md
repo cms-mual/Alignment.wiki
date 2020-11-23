@@ -182,7 +182,7 @@ cp /afs/cern.ch/user/g/grnewton/public/FireworksDebug/CMSSW_11_2_X_2020-11-11-11
 cmsShow --sim-geom-file cmsSimGeom-2021.root mc_sample.root
 ```
 If CMSSW_11_2_X_2020-11-18-1600 not working, use any 11_2_x release. 
-If a new geometry file is needed, it can be produced with this line: pp or mc
+If a new geometry file is needed, it can be produced with this line: simulated or reco pp
 ```
 cmsRun Fireworks/Geometry/python/dumpSimGeometry_cfg.py tag=“2021"
 cmsRun Fireworks/Geometry/python/dumpRecoGeometry_cfg.py tag=“2021"
