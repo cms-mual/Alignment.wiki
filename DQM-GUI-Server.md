@@ -36,4 +36,34 @@ Document used: [Set up your GUI Server (Link)](https://twiki.cern.ch/twiki/bin/v
 (how to create a DQM-GUI server using **Openstack**)
 
 ***
+Document used: ([Creating a linux virtual machine on Openstack](https://clouddocs.web.cern.ch/tutorial_using_a_browser/create_a_virtual_machine.html))
 
+1. You need to have a USR status to you cern account, or a status that allows you to own private virtual machines.
+2. After confirming the status of your account, subscribe following: [subscription](https://clouddocs.web.cern.ch/tutorial_using_a_browser/subscribe_to_the_cloud_service.html)
+3. Sign in to your OpenStack account on [openstack.cern.ch](http://openstack.cern.ch/)
+4. Set up a Keypair, by clicking on Import a Keypair:
+Key Pair Name: lxplus
+Public Key: (paste the public key here after generating a public key using the command below on your lxplus terminal)
+> ssh-keygen -t rsa -f cloud.key
+
+5. Click on Project>Compute>Instances from the left menu:
+
+Launch Instance
+
+(Under Details): Instance Name: pick a name that you would like
+
+(Under Source): Boot Source: Image
+
+From the list of items, select SLC6 or CC7 item (e.g. SLC6 - x86_64 [2018-08-20])
+
+(Under Flavor) pick m2.small, m2.medium, or m2.large (depending on what flavor you want)
+
+(Under keypair) lxplus should be selected which you established in step 4 above.
+
+Click on the Launch Instance blue button at the bottom-right of the dialog.
+
+
+6. You can check the booting process on your instances dashboard. If the virtual machine transfers to an Active state, you can open the console. The booting process may take a few minutes or some time.
+
+7. If successful, your console will give you ssh login prompt. Then, from lxplus, you can log in using
+> ssh root@hostname
