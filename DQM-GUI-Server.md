@@ -15,7 +15,21 @@ Document used: [Set up your GUI Server (Link)](https://twiki.cern.ch/twiki/bin/v
 
 >cd /tmp/$USER/testGui
 
-4. 
+4. Start the development part of the server:
+> source current/apps/dqmgui/128/etc/profile.d/env.sh
+
+> $PWD/current/config/dqmgui/manage -f dev start "I did read documentation"
+
+5. in order to find the hostname of your server, type:
+> hostname
+
+6. You may not be able to modify your firewall settings. use an ssh tunnel in this case. You can follow the document here for better understanding the ssh tunnel ([ssh tunnel](https://linuxize.com/post/how-to-setup-ssh-socks-tunnel-for-private-browsing/)).
+
+7. Once set up, you can access the GUI on your web browser:
+> http://localhost:8060/dqm/dev/
+
+8. Once finished working, stop the server:
+>  $PWD/current/config/dqmgui/manage -f dev stop "I did read documentation"
 
 ***
 
