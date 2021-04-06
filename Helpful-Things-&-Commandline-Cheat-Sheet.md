@@ -137,6 +137,10 @@ Global: root://cmsxrootd.fnal.gov//
 
 https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookStartingGrid#BasicGrid
 
+## Request a dataset
+
+https://twiki.cern.ch/twiki/bin/view/CMS/Rucio
+https://twiki.cern.ch/twiki/bin/view/CMSPublic/RucioUserDocsRules
 
 ## 2019 AlCaDB tutorial
 
