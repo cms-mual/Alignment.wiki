@@ -147,6 +147,10 @@ https://twiki.cern.ch/twiki/bin/view/CMSPublic/RucioUserDocsRules
 
 https://indico.cern.ch/event/828624/
 
+## 2021 AlCaDB tutorial
+
+https://indico.cern.ch/event/1026459/
+
 # CommandLine Cheat Sheet
 | Command       | Operation     | Example |
 | ------------- |:-------------:| ------------- |
