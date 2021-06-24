@@ -1,6 +1,7 @@
 # DB Maker Recipe
 ```
-scram p CMSSW CMSSW_11_3_0
+scram p -n GEMDBMaker CMSSW_11_3_0
+cd GEMDBMaker/src
 cmsenv
 git cms-merge-topic hyunyong:GEMAlDBMaker_11_3_0
 cd Alignment/MuonAlignment/test/
